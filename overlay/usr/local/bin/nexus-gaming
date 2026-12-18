@@ -1,0 +1,58 @@
+#!/usr/bin/env python3
+"""NEXUS Gaming Mode: fullscreen 640x480 pygame launcher. D-pad/arrows move, A/Enter select, B/Esc back."""
+import os, sys, json, subprocess, time, pygame
+ROMS=os.environ.get("NEXUS_ROMS","/data/roms"); STATE=os.path.expanduser("~/.nexus_state.json")
+CORES={"nes":"fceumm","snes":"snes9x","gb":"gambatte","gbc":"gambatte","gba":"mgba","megadrive":"genesis_plus_gx","psx":"pcsx_rearmed"}
+def load():
+    try: return json.load(open(STATE))
+    except Exception: return {"fav":[],"recent":[]}
+def save(s): json.dump(s,open(STATE,"w"))
+def scan():
+    g=[]
+    for sysn in sorted(os.listdir(ROMS)) if os.path.isdir(ROMS) else []:
+        d=os.path.join(ROMS,sysn)
+        if os.path.isdir(d):
+            for f in sorted(os.listdir(d)):
+                if not f.startswith("."): g.append((sysn,f,os.path.join(d,f)))
+    for f in sorted(os.listdir("/roms/ports")) if os.path.isdir("/roms/ports") else []:
+        if f.endswith(".sh"): g.append(("ports",f[:-3],os.path.join("/roms/ports",f)))
+    return g
+def launch(g,st):
+    sysn,name,path=g; st["recent"]=([path]+[p for p in st["recent"] if p!=path])[:10]; save(st)
+    if sysn=="ports": cmd=["bash",path]
+    elif sysn in CORES: cmd=["retroarch","-L","/usr/lib/libretro/%s_libretro.so"%CORES[sysn],path]
+    else: return
+    pygame.display.quit(); subprocess.call(cmd); pygame.display.init()
+def main():
+    pygame.init(); scr=pygame.display.set_mode((640,480),pygame.FULLSCREEN); pygame.mouse.set_visible(False)
+    pygame.joystick.init(); [pygame.joystick.Joystick(i).init() for i in range(pygame.joystick.get_count())]
+    f=pygame.font.Font(None,28); big=pygame.font.Font(None,44); st=load(); tabs=["Library","Recent","Favorites","System","Desktop","Power"]; t=0; i=0; clock=pygame.time.Clock()
+    while True:
+        lib=scan(); items={"Library":lib,"Recent":[g for g in lib if g[2] in st["recent"]],"Favorites":[g for g in lib if g[2] in st["fav"]]}.get(tabs[t],[])
+        for e in pygame.event.get():
+            if e.type==pygame.QUIT: return
+            k=None
+            if e.type==pygame.KEYDOWN: k={pygame.K_LEFT:"l",pygame.K_RIGHT:"r",pygame.K_UP:"u",pygame.K_DOWN:"d",pygame.K_RETURN:"a",pygame.K_f:"x"}.get(e.key)
+            if e.type==pygame.JOYHATMOTION: k={(-1,0):"l",(1,0):"r",(0,1):"u",(0,-1):"d"}.get(e.value)
+            if e.type==pygame.JOYBUTTONDOWN: k={0:"a",2:"x"}.get(e.button)
+            if k=="l": t=(t-1)%len(tabs); i=0
+            if k=="r": t=(t+1)%len(tabs); i=0
+            if k=="d" and items: i=min(i+1,len(items)-1)
+            if k=="u": i=max(i-1,0)
+            if k=="x" and items:
+                p=items[i][2]; st["fav"]=[x for x in st["fav"] if x!=p] if p in st["fav"] else st["fav"]+[p]; save(st)
+            if k=="a":
+                if tabs[t]=="Desktop": subprocess.call(["/usr/local/bin/nexus-switch","desktop"])
+                elif tabs[t]=="Power": subprocess.call(["sudo","systemctl","poweroff"])
+                elif items: launch(items[i],st)
+        scr.fill((14,16,24)); scr.blit(big.render("NEXUS",True,(120,170,255)),(20,14))
+        for n,name in enumerate(tabs): scr.blit(f.render(name,True,(255,255,255) if n==t else (110,115,130)),(20+n*100,70))
+        if tabs[t]=="System":
+            mem=[l.split() for l in open("/proc/meminfo")][:3]; load1=open("/proc/loadavg").read().split()[0]
+            for n,line in enumerate(["RAM free: %d MB / %d MB"%(int(mem[2][1])//1024,int(mem[0][1])//1024),"Load: "+load1]): scr.blit(f.render(line,True,(220,220,230)),(30,120+n*34))
+        else:
+            for n,g in enumerate(items[max(0,i-9):max(0,i-9)+10]):
+                sel=(max(0,i-9)+n==i); pygame.draw.rect(scr,(40,48,72) if sel else (20,23,34),(20,110+n*34,600,30),border_radius=6)
+                scr.blit(f.render(("★ " if g[2] in st["fav"] else "")+"[%s] %s"%(g[0],g[1]),True,(255,255,255)),(30,114+n*34))
+        pygame.display.flip(); clock.tick(30)
+main()

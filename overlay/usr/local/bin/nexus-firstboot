@@ -1,0 +1,5 @@
+#!/bin/bash
+# Grow partition 3 (/data) to fill the card, then resize its filesystem.
+set -e; DEV=$(findmnt -n -o SOURCE /data 2>/dev/null || blkid -L nexusdata); DISK=/dev/$(lsblk -no pkname $DEV)
+growpart_n=3; echo ", +" | sfdisk --no-reread -N $growpart_n $DISK || true; partprobe $DISK || true
+resize2fs $DEV; mkdir -p /data/roms; touch /var/lib/nexus/.expanded

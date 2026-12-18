@@ -1,0 +1,7 @@
+#!/bin/bash
+mode=$(cat /var/lib/nexus/mode 2>/dev/null || echo gaming)
+export XDG_RUNTIME_DIR=/run/user/$(id -u); mkdir -p $XDG_RUNTIME_DIR
+case $mode in
+  desktop) exec startx /usr/bin/startlxde -- :0 vt1 -nocursor 2>&1 ;;
+  *)       exec startx /usr/local/bin/nexus-gaming -- :0 vt1 -nocursor 2>&1 ;;
+esac

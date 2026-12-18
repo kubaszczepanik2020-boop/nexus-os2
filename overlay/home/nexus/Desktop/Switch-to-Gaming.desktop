@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Switch to Gaming Mode
+Exec=/usr/local/bin/nexus-switch gaming
+Icon=applications-games

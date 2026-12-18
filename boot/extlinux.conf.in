@@ -1,0 +1,5 @@
+DEFAULT nexus
+LABEL nexus
+  LINUX /Image
+  FDT /@DTB@
+  APPEND root=LABEL=nexusroot rootwait rw quiet console=ttyS2,1500000 fsck.repair=yes

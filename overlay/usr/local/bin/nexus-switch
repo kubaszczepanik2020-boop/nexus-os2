@@ -1,0 +1,3 @@
+#!/bin/bash
+# usage: nexus-switch gaming|desktop  -- restarts the session service, no reboot
+case "$1" in gaming|desktop) echo "$1" | sudo tee /var/lib/nexus/mode >/dev/null; sudo systemctl restart nexus-session.service ;; *) echo "usage: $0 gaming|desktop"; exit 2;; esac

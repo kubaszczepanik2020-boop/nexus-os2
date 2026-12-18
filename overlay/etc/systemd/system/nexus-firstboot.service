@@ -1,0 +1,9 @@
+[Unit]
+Description=NEXUS first boot: expand /data
+Before=local-fs.target
+ConditionPathExists=!/var/lib/nexus/.expanded
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/nexus-firstboot
+[Install]
+WantedBy=multi-user.target

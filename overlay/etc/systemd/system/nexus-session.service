@@ -1,0 +1,15 @@
+[Unit]
+Description=NEXUS session (gaming/desktop, chosen by /var/lib/nexus/mode)
+After=systemd-user-sessions.service nexus-firstboot.service
+Conflicts=getty@tty1.service
+[Service]
+User=nexus
+PAMName=login
+TTYPath=/dev/tty1
+StandardInput=tty
+Environment=HOME=/home/nexus
+ExecStart=/usr/local/bin/nexus-session-run
+Restart=always
+RestartSec=1
+[Install]
+WantedBy=multi-user.target
