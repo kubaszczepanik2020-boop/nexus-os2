@@ -1,0 +1,1507 @@
+Setting up libjbig0:arm64 (2.1-6.1) ...
+Setting up libfm-data (1.3.2-1) ...
+Setting up librav1e0:arm64 (0.5.1-6) ...
+Setting up libpcre2-16-0:arm64 (10.42-1+deb12u2) ...
+Setting up libcolord2:arm64 (1.4.6-2.2) ...
+Setting up libjansson4:arm64 (2.14-2) ...
+Setting up libsnappy1v5:arm64 (1.1.9-3) ...
+Setting up poppler-data (0.4.12-1) ...
+Setting up libkrb5support0:arm64 (1.20.1-2+deb12u5) ...
+Setting up lxmenu-data (0.1.5-2.1) ...
+Setting up libsasl2-modules-db:arm64 (2.1.28+dfsg-10+deb12u1) ...
+Setting up libcap2-bin (1:2.66-4+deb12u3+b1) ...
+Setting up libdconf1:arm64 (0.40.0-4) ...
+Setting up libwnck-common (2.30.7-6) ...
+Setting up libasound2-data (1.2.8-1) ...
+Setting up libid3tag0:arm64 (0.15.1b-14) ...
+Setting up ca-certificates (20250419~deb12u2) ...
+Updating certificates in /etc/ssl/certs...
+rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+21 added, 15 removed; done.
+Setting up libfontenc1:arm64 (1:1.1.4-1) ...
+Setting up libz3-4:arm64 (4.8.12-3.1) ...
+Setting up libblas3:arm64 (3.11.0-2) ...
+update-alternatives: using /usr/lib/aarch64-linux-gnu/blas/libblas.so.3 to provide /usr/lib/aarch64-linux-gnu/libblas.so.3 (libblas.so.3-aarch64-linux-gnu) in auto mode
+Setting up libjavascriptcoregtk-4.1-0:arm64 (2.50.6-1~deb12u2) ...
+Setting up libflac12:arm64 (1.4.2+ds-2) ...
+Setting up libgles2:arm64 (1.6.0-1) ...
+Setting up libjpeg62-turbo:arm64 (1:2.1.5-2) ...
+Setting up emacsen-common (3.0.5) ...
+Setting up libslang2:arm64 (2.3.3-3) ...
+Setting up libva2:arm64 (2.17.0-1) ...
+Setting up firmware-brcm80211 (20230210-5) ...
+Setting up libmbedcrypto7:arm64 (2.28.3-1) ...
+Setting up libx11-data (2:1.8.4-2+deb12u2) ...
+Setting up libepoxy0:arm64 (1.5.10-1) ...
+Setting up libmpfr6:arm64 (4.2.0-1) ...
+Setting up libjbig2dec0:arm64 (0.19-3+deb12u1) ...
+Setting up librtmp1:arm64 (2.4+20151223.gitfa8646d.1-2+b2) ...
+Setting up libavahi-common-data:arm64 (0.8-10+deb12u1) ...
+Setting up libncurses6:arm64 (6.4-4) ...
+Setting up libdbus-1-3:arm64 (1.14.10-1~deb12u2) ...
+Setting up xfonts-encodings (1:1.0.4-2.2) ...
+Setting up zenity-common (3.44.0-1) ...
+Setting up libfribidi0:arm64 (1.0.8-2.1) ...
+Setting up libopus0:arm64 (1.3.1-3) ...
+Setting up libexif12:arm64 (0.6.24-1+deb12u1) ...
+Setting up libproc2-0:arm64 (2:4.0.2-3) ...
+Setting up libpng16-16:arm64 (1.6.39-2+deb12u6) ...
+Setting up libmpc3:arm64 (1.3.1-1) ...
+Setting up libvorbis0a:arm64 (1.3.7-1) ...
+Setting up udev (252.39-1~deb12u2) ...
+A chroot environment has been detected, udev not started.
+Detected unsafe path transition / (owned by 1001) → /dev (owned by root) during canonicalization of /dev/loop-control.
+Detected unsafe path transition / (owned by 1001) → /dev (owned by root) during canonicalization of /dev/net/tun.
+Detected unsafe path transition / (owned by 1001) → /dev (owned by root) during canonicalization of /dev/fuse.
+Detected unsafe path transition / (owned by 1001) → /dev (owned by root) during canonicalization of /dev/kvm.
+Detected unsafe path transition / (owned by 1001) → /dev (owned by root) during canonicalization of /dev/vhost-net.
+Detected unsafe path transition / (owned by 1001) → /dev (owned by root) during canonicalization of /dev/vhost-vsock.
+Setting up libidn12:arm64 (1.41-1) ...
+Setting up liborc-0.4-0:arm64 (1:0.4.33-2) ...
+Setting up lxde-common (0.99.2-4) ...
+Setting up sudo (1.9.13p3-1+deb12u4) ...
+Detected unsafe path transition / (owned by 1001) → /run (owned by root) during canonicalization of /run.
+Running in chroot, ignoring request.
+Setting up fonts-dejavu-core (2.37-6) ...
+Setting up libgav1-1:arm64 (0.18.0-1+b1) ...
+Setting up libpcsclite1:arm64 (1.9.9-2) ...
+Setting up libsensors5:arm64 (1:3.6.0-7.1) ...
+Setting up libjxl0.7:arm64 (0.7.0-10+deb12u1) ...
+Setting up libncursesw6:arm64 (6.4-4) ...
+Setting up libk5crypto3:arm64 (1.20.1-2+deb12u5) ...
+Setting up libdav1d6:arm64 (1.0.0-2+deb12u1) ...
+Setting up libglapi-mesa:arm64 (22.3.6-1+deb12u2) ...
+Setting up libnm0:arm64 (1.42.4-1+deb12u1) ...
+Setting up libsasl2-2:arm64 (2.1.28+dfsg-10+deb12u1) ...
+Setting up libgfortran5:arm64 (12.2.0-14+deb12u1) ...
+Setting up libmtdev1:arm64 (1.1.6-1) ...
+Setting up libsoup2.4-common (2.74.3-1+deb12u1) ...
+Setting up libwebp7:arm64 (1.2.4-0.2+deb12u1) ...
+Setting up libgif7:arm64 (5.2.1-2.5+deb12u1) ...
+Setting up xdg-dbus-proxy (0.1.4-3+deb12u2) ...
+Setting up libnuma1:arm64 (2.0.16-1) ...
+Setting up libparted2:arm64 (3.5-3+deb12u1) ...
+Setting up libsrt1.5-gnutls:arm64 (1.5.1-1+deb12u2) ...
+Setting up libtag1v5:arm64 (1.13-2+deb12u1) ...
+Setting up sensible-utils (0.0.17+nmu1) ...
+Setting up libdv4:arm64 (1.0.0-15) ...
+Setting up ocl-icd-libopencl1:arm64 (2.3.1-1) ...
+Setting up libduktape207:arm64 (2.7.0-2) ...
+Setting up libasyncns0:arm64 (0.8-6+b3) ...
+Setting up libxshmfence1:arm64 (1.3-1) ...
+Setting up libmm-glib0:arm64 (1.20.4-1) ...
+Setting up at-spi2-common (2.46.0-5) ...
+Setting up libbluetooth3:arm64 (5.66-1+deb12u3) ...
+Setting up libwavpack1:arm64 (5.6.0-1) ...
+Setting up libtiff6:arm64 (4.5.0-6+deb12u5) ...
+Setting up dbus-session-bus-common (1.14.10-1~deb12u2) ...
+Setting up procps (2:4.0.2-3) ...
+Setting up libasound2:arm64 (1.2.8-1+b1) ...
+Setting up libv4lconvert0:arm64 (1.22.1-5+b2) ...
+Setting up libnl-3-200:arm64 (3.7.0-0.2+b1) ...
+Setting up libxcvt0:arm64 (0.1.2-1) ...
+Setting up libmd4c0:arm64 (0.4.8-1) ...
+Setting up libopenjp2-7:arm64 (2.5.0-2+deb12u3) ...
+Setting up libthai-data (0.1.29-1) ...
+Setting up lxpanel-data (0.10.1-2) ...
+Setting up libssh2-1:arm64 (1.10.0-3+deb12u1) ...
+Setting up libvpx7:arm64 (1.12.0-1+deb12u5) ...
+Setting up sgml-base (1.31) ...
+Setting up libgtk2.0-common (2.24.33-2+deb12u1) ...
+Setting up libatk1.0-0:arm64 (2.46.0-5) ...
+Setting up libkrb5-3:arm64 (1.20.1-2+deb12u5) ...
+Setting up fonts-droid-fallback (1:6.0.1r16-1.1) ...
+Setting up libwayland-egl1:arm64 (1.21.0-1) ...
+Setting up libndp0:arm64 (1.8-1+deb12u1) ...
+Setting up libhunspell-1.7-0:arm64 (1.7.1-1) ...
+Setting up glib-networking-common (2.74.0-4) ...
+Setting up lsb-release (12.0-1) ...
+Setting up dbus-system-bus-common (1.14.10-1~deb12u2) ...
+Setting up libisl23:arm64 (0.25-1.1) ...
+Setting up libde265-0:arm64 (1.0.11-1+deb12u4) ...
+Setting up libsamplerate0:arm64 (0.2.2-3) ...
+Setting up timgm6mb-soundfont (1.3-5) ...
+update-alternatives: using /usr/share/sounds/sf2/TimGM6mb.sf2 to provide /usr/share/sounds/sf2/default-GM.sf2 (default-GM.sf2) in auto mode
+update-alternatives: using /usr/share/sounds/sf2/TimGM6mb.sf2 to provide /usr/share/sounds/sf3/default-GM.sf3 (default-GM.sf3) in auto mode
+Setting up libwebpmux3:arm64 (1.2.4-0.2+deb12u1) ...
+Setting up libbsd0:arm64 (0.11.7-2) ...
+Setting up libatopology2:arm64 (1.2.8-1+b1) ...
+Setting up libdrm-common (2.4.114-1) ...
+Setting up libyuv0:arm64 (0.0~git20230123.b2528b0-1) ...
+Setting up libelf1:arm64 (0.188-2.1) ...
+Setting up libopusfile0:arm64 (0.12-4) ...
+Setting up libevdev2:arm64 (1.13.0+dfsg-1) ...
+Setting up readline-common (8.2-1.3) ...
+Setting up libxml2:arm64 (2.9.14+dfsg-1.3~deb12u6) ...
+Setting up iso-codes (4.15.0-1) ...
+Setting up dbus-bin (1.14.10-1~deb12u2) ...
+Setting up liblocale-gettext-perl (1.07-5) ...
+Setting up libiw30:arm64 (30~pre9-14) ...
+Setting up libgudev-1.0-0:arm64 (237-2) ...
+Setting up libpolkit-gobject-1-0:arm64 (122-3) ...
+Setting up libzvbi-common (0.2.41-1+deb12u1) ...
+Setting up libsecret-common (0.20.5-3) ...
+Setting up libmp3lame0:arm64 (3.100-6) ...
+Setting up libvorbisenc2:arm64 (1.3.7-1) ...
+Setting up laptop-detect (0.16) ...
+Setting up libiec61883-0:arm64 (1.2.0-6+b1) ...
+Setting up libwacom-common (2.6.0-1) ...
+Setting up libxkbcommon0:arm64 (1.5.0-1) ...
+Setting up libwayland-client0:arm64 (1.21.0-1) ...
+Setting up libavc1394-0:arm64 (0.5.4-5) ...
+Setting up glib-networking-services (2.74.0-4) ...
+Setting up libzvbi0:arm64 (0.2.41-1+deb12u1) ...
+Setting up libice6:arm64 (2:1.0.10-1) ...
+Setting up libdw1:arm64 (0.188-2.1) ...
+Setting up libxdmcp6:arm64 (1:1.1.2-3) ...
+Setting up liblapack3:arm64 (3.11.0-2) ...
+update-alternatives: using /usr/lib/aarch64-linux-gnu/lapack/liblapack.so.3 to provide /usr/lib/aarch64-linux-gnu/liblapack.so.3 (liblapack.so.3-aarch64-linux-gnu) in auto mode
+Setting up cpp-12 (12.2.0-14+deb12u1) ...
+Setting up libxcb1:arm64 (1.15-1) ...
+Setting up libnewt0.52:arm64 (0.52.23-1+b1) ...
+Setting up libfftw3-single3:arm64 (3.3.10-1) ...
+Setting up libxcb-xfixes0:arm64 (1.15-1) ...
+Setting up libcaca0:arm64 (0.99.beta20-3+deb12u1) ...
+Setting up retroarch-assets (1.7.6+git20221024+dfsg-3) ...
+Setting up libavif15:arm64 (0.11.1-1+deb12u1) ...
+Setting up libfm-extra4:arm64 (1.3.2-1) ...
+Setting up libxcb-xinput0:arm64 (1.15-1) ...
+Setting up libwoff1:arm64 (1.0.2-2) ...
+Setting up dictionaries-common (1.29.5) ...
+Setting up libxcb-render0:arm64 (1.15-1) ...
+Setting up libsoxr0:arm64 (0.1.3-4) ...
+Setting up libwacom9:arm64 (2.6.0-1) ...
+Setting up fontconfig-config (2.14.1-4) ...
+Setting up libxcb-glx0:arm64 (1.15-1) ...
+Setting up libwebpdemux2:arm64 (1.2.4-0.2+deb12u1) ...
+Setting up libmanette-0.2-0:arm64 (0.2.6-3+b1) ...
+Setting up libedit2:arm64 (3.1-20221030-2) ...
+Setting up libreadline8:arm64 (8.2-1.3) ...
+Setting up libxcb-keysyms1:arm64 (0.4.0-1+b2) ...
+Setting up libxcb-shape0:arm64 (1.15-1) ...
+Setting up libavahi-common3:arm64 (0.8-10+deb12u1) ...
+Setting up parted (3.5-3+deb12u1) ...
+Setting up libxcb-render-util0:arm64 (0.3.9-1+b1) ...
+Setting up libxcb-shm0:arm64 (1.15-1) ...
+Setting up libxcb-icccm4:arm64 (0.4.1-1.1) ...
+Setting up dbus-daemon (1.14.10-1~deb12u2) ...
+Detected unsafe path transition / (owned by 1001) → /var (owned by root) during canonicalization of /var/lib.
+Detected unsafe path transition / (owned by 1001) → /var (owned by root) during canonicalization of /var/lib/dbus.
+Detected unsafe path transition / (owned by 1001) → /run (owned by root) during canonicalization of /run/dbus.
+Setting up libldap-2.5-0:arm64 (2.5.13+dfsg-5) ...
+Setting up fdisk (2.38.1-5+deb12u4) ...
+Setting up libxcb-util1:arm64 (0.4.0-1+b1) ...
+Setting up libinput-bin (1.22.1-1+deb12u1) ...
+Setting up libxcb-xkb1:arm64 (1.15-1) ...
+Setting up libxcb-image0:arm64 (0.4.0-2) ...
+Setting up libnl-route-3-200:arm64 (3.7.0-0.2+b1) ...
+Setting up librist4:arm64 (0.2.7+dfsg-1) ...
+Setting up libxcb-present0:arm64 (1.15-1) ...
+Setting up libv4l-0:arm64 (1.22.1-5+b2) ...
+Setting up libthai0:arm64 (0.1.29-1) ...
+Setting up libvorbisfile3:arm64 (1.3.7-1) ...
+Setting up alsa-utils (1.2.8-1) ...
+Setting up libsecret-1-0:arm64 (0.20.5-3) ...
+Setting up libxcb-xinerama0:arm64 (1.15-1) ...
+Setting up libfreetype6:arm64 (2.12.1+dfsg-5+deb12u4) ...
+Setting up libxcb-sync1:arm64 (1.15-1) ...
+Setting up libdbus-glib-1-2:arm64 (0.112-3) ...
+Setting up libteamdctl0:arm64 (1.31-1) ...
+Setting up dbus (1.14.10-1~deb12u2) ...
+Running in chroot, ignoring request.
+Setting up shared-mime-info (2.2-1) ...
+Setting up libportmidi0:arm64 (1:217-6.1) ...
+Setting up libxkbcommon-x11-0:arm64 (1.5.0-1) ...
+Setting up libgssapi-krb5-2:arm64 (1.20.1-2+deb12u5) ...
+Setting up ucf (3.0043+nmu1+deb12u1) ...
+Setting up libqt5core5a:arm64 (5.15.8+dfsg-11+deb12u3) ...
+Setting up libx265-199:arm64 (3.5-2+b1) ...
+Setting up libxcb-dri2-0:arm64 (1.15-1) ...
+Setting up libjack-jackd2-0:arm64 (1.9.21~dfsg-3) ...
+Setting up libdrm2:arm64 (2.4.114-1+b1) ...
+Setting up libflite1:arm64 (2.2-5) ...
+Setting up libva-drm2:arm64 (2.17.0-1) ...
+Setting up libqt5dbus5:arm64 (5.15.8+dfsg-11+deb12u3) ...
+Setting up libwayland-cursor0:arm64 (1.21.0-1) ...
+Setting up libxcb-randr0:arm64 (1.15-1) ...
+Setting up cpp (4:12.2.0-3) ...
+Setting up xml-core (0.18+nmu1) ...
+Setting up libllvm15:arm64 (1:15.0.6-4+b1) ...
+Setting up libnl-genl-3-200:arm64 (3.7.0-0.2+b1) ...
+Setting up libxslt1.1:arm64 (1.1.35-1+deb12u4) ...
+Setting up hunspell-en-us (1:2020.12.07-2) ...
+Setting up libpam-systemd:arm64 (252.39-1~deb12u2) ...
+Setting up libdecor-0-0:arm64 (0.1.1-2) ...
+Setting up libcurl4:arm64 (7.88.1-10+deb12u15) ...
+Setting up libpolkit-agent-1-0:arm64 (122-3) ...
+Setting up libx11-6:arm64 (2:1.8.4-2+deb12u2) ...
+Setting up libharfbuzz0b:arm64 (6.0.0+dfsg-3) ...
+Setting up libgdk-pixbuf-2.0-0:arm64 (2.42.10+dfsg-1+deb12u4) ...
+Setting up curl (7.88.1-10+deb12u15) ...
+Setting up libfontconfig1:arm64 (2.14.1-4) ...
+Setting up libsndfile1:arm64 (1.2.0-1+deb12u1) ...
+Setting up libxkbfile1:arm64 (1:1.1.0-1) ...
+Setting up libmenu-cache-bin (1.1.0-1.1) ...
+Setting up keyboard-configuration (1.221) ...
+cat: '/sys/bus/usb/devices/*:*/bInterfaceClass': No such file or directory
+cat: '/sys/bus/usb/devices/*:*/bInterfaceSubClass': No such file or directory
+cat: '/sys/bus/usb/devices/*:*/bInterfaceProtocol': No such file or directory
+Setting up iw (5.19-1) ...
+Setting up libbluray2:arm64 (1:1.3.4-1) ...
+Setting up libxcomposite1:arm64 (1:0.4.5-1) ...
+Setting up libsm6:arm64 (2:1.2.3-1) ...
+Setting up libxfont2:arm64 (1:2.0.6-1+deb12u1) ...
+Setting up libopenmpt0:arm64 (0.6.9-1) ...
+Setting up libinstpatch-1.0-2:arm64 (1.1.6-1) ...
+Setting up libavahi-client3:arm64 (0.8-10+deb12u1) ...
+Setting up libxmuu1:arm64 (2:1.1.3-3) ...
+Setting up libgstreamer1.0-0:arm64 (1.22.0-2+deb12u1) ...
+Setcap worked! gst-ptp-helper is not suid!
+Setting up libaa1:arm64 (1.4p5-50) ...
+Setting up libdrm-amdgpu1:arm64 (2.4.114-1+b1) ...
+Setting up libssh-gcrypt-4:arm64 (0.10.6-0+deb12u3) ...
+Setting up libtirpc3:arm64 (1.3.3+ds-1) ...
+Setting up libxcb-dri3-0:arm64 (1.15-1) ...
+Setting up libinput10:arm64 (1.22.1-1+deb12u1) ...
+Setting up libpaper1:arm64 (1.1.29) ...
+
+Creating config file /etc/papersize with new version
+Setting up gtk-update-icon-cache (3.24.38-2~deb12u3) ...
+Setting up libx11-xcb1:arm64 (2:1.8.4-2+deb12u2) ...
+Setting up fontconfig (2.14.1-4) ...
+Regenerating fonts cache... done.
+Setting up libdrm-nouveau2:arm64 (2.4.114-1+b1) ...
+Setting up libharfbuzz-icu0:arm64 (6.0.0+dfsg-3) ...
+Setting up libxdamage1:arm64 (1:1.1.6-1) ...
+Setting up libzmq5:arm64 (4.3.4-6) ...
+Setting up libxpm4:arm64 (1:3.5.12-1.1+deb12u1) ...
+Setting up libxrender1:arm64 (1:0.9.10-1.1) ...
+Setting up libgbm1:arm64 (22.3.6-1+deb12u2) ...
+Setting up libpulse0:arm64 (16.1+dfsg1-2+b1) ...
+Setting up libenchant-2-2:arm64 (2.3.3-2) ...
+Setting up libdrm-radeon1:arm64 (2.4.114-1+b1) ...
+Setting up htop (3.2.2-2) ...
+Setting up libpango-1.0-0:arm64 (1.50.12+ds-1) ...
+Setting up libgl1-mesa-dri:arm64 (22.3.6-1+deb12u2) ...
+Setting up libheif1:arm64 (1.15.1-1+deb12u3) ...
+Setting up libxext6:arm64 (2:1.3.4-1+b1) ...
+Setting up libgstreamer-plugins-base1.0-0:arm64 (1.22.0-3+deb12u7) ...
+Setting up libcurl3-gnutls:arm64 (7.88.1-10+deb12u15) ...
+Setting up xfonts-utils (1:7.7+6) ...
+Setting up libcairo2:arm64 (1.16.0-7) ...
+Setting up libqt5network5:arm64 (5.15.8+dfsg-11+deb12u3) ...
+Setting up libxxf86vm1:arm64 (1:1.1.4-1+b2) ...
+Setting up wpasupplicant (2:2.10-12+deb12u3) ...
+Created symlink /etc/systemd/system/dbus-fi.w1.wpa_supplicant1.service → /lib/systemd/system/wpa_supplicant.service.
+Created symlink /etc/systemd/system/multi-user.target.wants/wpa_supplicant.service → /lib/systemd/system/wpa_supplicant.service.
+Setting up dbus-user-session (1.14.10-1~deb12u2) ...
+Setting up bluez (5.66-1+deb12u3) ...
+Running in chroot, ignoring request.
+Reloading system message bus config...Failed to open connection to "system" message bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+invoke-rc.d: initscript dbus, action "force-reload" failed.
+Running in chroot, ignoring request.
+Created symlink /etc/systemd/system/dbus-org.bluez.service → /lib/systemd/system/bluetooth.service.
+Created symlink /etc/systemd/system/bluetooth.target.wants/bluetooth.service → /lib/systemd/system/bluetooth.service.
+Setting up libegl-mesa0:arm64 (22.3.6-1+deb12u2) ...
+Setting up adwaita-icon-theme (43-1) ...
+update-alternatives: using /usr/share/icons/Adwaita/cursor.theme to provide /usr/share/icons/default/index.theme (x-cursor-theme) in auto mode
+Setting up libxfixes3:arm64 (1:6.0.0-2) ...
+Setting up libnotify4:arm64 (0.8.1-1) ...
+Setting up libxinerama1:arm64 (2:1.1.4-3) ...
+Setting up libxv1:arm64 (2:1.0.11-1.1) ...
+Setting up libxrandr2:arm64 (2:1.5.2-2+b1) ...
+Setting up libobt2v5 (3.6.1-10) ...
+Setting up libxt6:arm64 (1:1.2.1-1.1) ...
+Setting up libcups2:arm64 (2.4.2-3+deb12u11) ...
+Setting up xauth (1:1.1.2-1) ...
+Setting up libvdpau1:arm64 (1.5-2) ...
+Setting up libtheora0:arm64 (1.1.1+dfsg.1-16.1+deb12u1) ...
+Setting up libnsl2:arm64 (1.3.0-2) ...
+Setting up libegl1:arm64 (1.6.0-1) ...
+Setting up libmenu-cache3:arm64 (1.1.0-1.1) ...
+Setting up libcairo-gobject2:arm64 (1.16.0-7) ...
+Setting up libxss1:arm64 (1:1.2.3-1) ...
+Setting up libpangoft2-1.0-0:arm64 (1.50.12+ds-1) ...
+Setting up libva-x11-2:arm64 (2.17.0-1) ...
+Setting up libpangocairo-1.0-0:arm64 (1.50.12+ds-1) ...
+Setting up libxres1:arm64 (2:1.2.1-1) ...
+Setting up libstartup-notification0:arm64 (0.12-6+b1) ...
+Setting up xinit (1.4.0-1) ...
+Setting up libxft2:arm64 (2.3.6-1) ...
+Setting up libxmu6:arm64 (2:1.1.3-3) ...
+Setting up libglx-mesa0:arm64 (22.3.6-1+deb12u2) ...
+Setting up libpangoxft-1.0-0:arm64 (1.50.12+ds-1) ...
+Setting up libxi6:arm64 (2:1.8-1+b1) ...
+Setting up libglx0:arm64 (1.6.0-1) ...
+Setting up libpython3.11-stdlib:arm64 (3.11.2-6+deb12u9) ...
+Setting up libxcursor1:arm64 (1:1.2.1-1) ...
+Setting up dconf-service (0.40.0-4) ...
+Setting up libxaw7:arm64 (2:1.0.14-1) ...
+Setting up libatspi2.0-0:arm64 (2.46.0-5) ...
+Setting up fonts-urw-base35 (20200910-7) ...
+Setting up x11-xserver-utils (7.7+9+b1) ...
+Setting up librsvg2-2:arm64 (2.54.7+dfsg-1~deb12u2) ...
+Setting up libatk-bridge2.0-0:arm64 (2.46.0-5) ...
+Setting up libavutil57:arm64 (7:5.1.9-0+deb12u1) ...
+Setting up gstreamer1.0-plugins-base:arm64 (1.22.0-3+deb12u7) ...
+Setting up libgl1:arm64 (1.6.0-1) ...
+Setting up libswresample4:arm64 (7:5.1.9-0+deb12u1) ...
+Setting up libshout3:arm64 (2.4.6-1+b1) ...
+Setting up libfm4:arm64 (1.3.2-1) ...
+Setting up libavcodec59:arm64 (7:5.1.9-0+deb12u1) ...
+Setting up libsdl2-2.0-0:arm64 (2.26.5+dfsg-1) ...
+Setting up libswscale6:arm64 (7:5.1.9-0+deb12u1) ...
+Setting up libfluidsynth3:arm64 (2.3.1-2) ...
+Setting up libpython3-stdlib:arm64 (3.11.2-1+b1) ...
+Setting up libchromaprint1:arm64 (1.5.1-2+b1) ...
+Setting up libsdl2-image-2.0-0:arm64 (2.6.3+dfsg-1) ...
+Setting up libgs10-common (10.0.0~dfsg-11+deb12u9) ...
+Setting up python3.11 (3.11.2-6+deb12u9) ...
+Setting up libavformat59:arm64 (7:5.1.9-0+deb12u1) ...
+Setting up dconf-gsettings-backend:arm64 (0.40.0-4) ...
+Setting up x11-xkb-utils (7.7+7) ...
+Setting up libgtk2.0-0:arm64 (2.24.33-2+deb12u1) ...
+Setting up libqt5gui5:arm64 (5.15.8+dfsg-11+deb12u3) ...
+Setting up libqt5widgets5:arm64 (5.15.8+dfsg-11+deb12u3) ...
+Setting up python3 (3.11.2-1+b1) ...
+Setting up libkeybinder0 (0.3.1-2.1) ...
+Setting up libgstreamer-gl1.0-0:arm64 (1.22.0-3+deb12u7) ...
+Setting up libsdl2-mixer-2.0-0:arm64 (2.6.2+dfsg-2) ...
+Setting up python3-evdev (1.6.1+dfsg-1+b2) ...
+Setting up libwnck22:arm64 (2.30.7-6+b1) ...
+Setting up lxappearance (0.6.3-1+b1) ...
+Setting up libsdl2-ttf-2.0-0:arm64 (2.20.1+dfsg-2) ...
+Setting up xserver-common (2:21.1.7-3+deb12u13) ...
+Setting up python3-lib2to3 (3.11.2-3) ...
+Setting up libgtk-3-common (3.24.38-2~deb12u3) ...
+Setting up libgs10:arm64 (10.0.0~dfsg-11+deb12u9) ...
+Setting up python3-pkg-resources (66.1.1-1+deb12u2) ...
+Setting up libxklavier16:arm64 (5.4-4) ...
+Setting up python3-distutils (3.11.2-3) ...
+Setting up libfm-gtk4:arm64 (1.3.2-1) ...
+Setting up gsettings-desktop-schemas (43.0-1) ...
+Setting up retroarch (1.14.0+dfsg-1) ...
+Setting up pcmanfm (1.3.2-1) ...
+Setting up python3-setuptools (66.1.1-1+deb12u2) ...
+Setting up libfm-modules:arm64 (1.3.2-1) ...
+Setting up libgtk-3-0:arm64 (3.24.38-2~deb12u3) ...
+Setting up lxpanel (0.10.1-2) ...
+Setting up xserver-xorg-core (2:21.1.7-3+deb12u13) ...
+Setting up libspectre1:arm64 (0.2.12-1) ...
+Setting up libvte-2.91-0:arm64 (0.70.6-2~deb12u1) ...
+Setting up libayatana-ido3-0.4-0:arm64 (0.9.3-1) ...
+Setting up python3-wheel (0.38.4-2) ...
+Setting up libimlib2:arm64 (1.10.0-4+deb12u1) ...
+Setting up python3-pip (23.0.1+dfsg-1) ...
+Setting up python3-numpy (1:1.24.2-1+deb12u1) ...
+Setting up lxterminal (0.4.0-2) ...
+update-alternatives: using /usr/bin/lxterminal to provide /usr/bin/x-terminal-emulator (x-terminal-emulator) in auto mode
+Setting up python3-pygame (2.1.2+dfsg-5+b1) ...
+Setting up liblightdm-gobject-1-0:arm64 (1.26.0-8+deb12u1) ...
+Setting up glib-networking:arm64 (2.74.0-4) ...
+Setting up libobrender32v5 (3.6.1-10) ...
+Setting up libayatana-indicator3-7:arm64 (0.9.3-1) ...
+Setting up lightdm-gtk-greeter (2.0.8-2+b1) ...
+update-alternatives: using /usr/share/xgreeters/lightdm-gtk-greeter.desktop to provide /usr/share/xgreeters/lightdm-greeter.desktop (lightdm-greeter) in auto mode
+Setting up lightdm (1.26.0-8+deb12u1) ...
+Adding group `lightdm' (GID 108) ...
+Done.
+Adding system user `lightdm' (UID 101) ...
+Adding new user `lightdm' (UID 101) with group `lightdm' ...
+Creating home directory `/var/lib/lightdm' ...
+usermod: no changes
+usermod: no changes
+Running in chroot, ignoring request.
+Reloading system message bus config...Failed to open connection to "system" message bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+invoke-rc.d: initscript dbus, action "reload" failed.
+Setting up libsoup2.4-1:arm64 (2.74.3-1+deb12u1) ...
+Setting up gstreamer1.0-plugins-good:arm64 (1.22.0-5+deb12u4) ...
+Setting up xserver-xorg-input-evdev (1:2.10.6-2+b1) ...
+Setting up libsoup-3.0-0:arm64 (3.2.3-0+deb12u2) ...
+Setting up light-locker (1.8.0-3) ...
+Setting up openbox (3.6.1-10) ...
+update-alternatives: using /usr/bin/openbox to provide /usr/bin/x-window-manager (x-window-manager) in auto mode
+update-alternatives: using /usr/bin/openbox-session to provide /usr/bin/x-session-manager (x-session-manager) in auto mode
+Setting up lxlock (0.5.5-2) ...
+Setting up libwebkit2gtk-4.1-0:arm64 (2.50.6-1~deb12u2) ...
+Setting up zenity (3.44.0-1) ...
+Processing triggers for libc-bin (2.36-9+deb12u14) ...
+Processing triggers for systemd (252.39-1~deb12u2) ...
+Processing triggers for sgml-base (1.31) ...
+Setting up polkitd (122-3) ...
+Creating group 'polkitd' with GID 997.
+Creating user 'polkitd' (polkit) with UID 997 and GID 997.
+Running in chroot, ignoring request.
+Reloading system message bus config...Failed to open connection to "system" message bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+invoke-rc.d: initscript dbus, action "reload" failed.
+Detected unsafe path transition /etc (owned by 1001) → /etc/polkit-1 (owned by root) during canonicalization of /etc/polkit-1.
+Detected unsafe path transition / (owned by 1001) → /var (owned by root) during canonicalization of /var/lib.
+start-stop-daemon: unable to stat /usr/libexec/polkitd (No such file or directory)
+Setting up pkexec (122-3) ...
+Setting up network-manager (1.42.4-1+deb12u1) ...
+Created symlink /etc/systemd/system/dbus-org.freedesktop.nm-dispatcher.service → /lib/systemd/system/NetworkManager-dispatcher.service.
+Created symlink /etc/systemd/system/network-online.target.wants/NetworkManager-wait-online.service → /lib/systemd/system/NetworkManager-wait-online.service.
+Created symlink /etc/systemd/system/multi-user.target.wants/NetworkManager.service → /lib/systemd/system/NetworkManager.service.
+Setting up policykit-1 (122-3) ...
+Setting up lxsession-logout (0.5.5-2+b1) ...
+Setting up lxpolkit (0.5.5-2+b1) ...
+Setting up lxsession (0.5.5-2+b1) ...
+update-alternatives: using /usr/bin/lxsession to provide /usr/bin/x-session-manager (x-session-manager) in auto mode
+Setting up openbox-lxde-session (0.99.2-4) ...
+update-alternatives: using /usr/bin/startlxde to provide /usr/bin/x-session-manager (x-session-manager) in auto mode
+Setting up lxde-core (11) ...
+Processing triggers for ca-certificates (20250419~deb12u2) ...
+Updating certificates in /etc/ssl/certs...
+0 added, 0 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+Processing triggers for dictionaries-common (1.29.5) ...
+Processing triggers for dbus (1.14.10-1~deb12u2) ...
+useradd: warning: the home directory /home/nexus already exists.
+useradd: Not copying any file from skel directory into it.
+Created symlink /etc/systemd/system/multi-user.target.wants/nexus-session.service → /etc/systemd/system/nexus-session.service.
+Created symlink /etc/systemd/system/multi-user.target.wants/nexus-firstboot.service → /etc/systemd/system/nexus-firstboot.service.
+Removed "/etc/systemd/system/getty.target.wants/getty@tty1.service".
+++ umount -l /home/runner/work/nexus-os2/nexus-os2/work/rootfs/proc /home/runner/work/nexus-os2/nexus-os2/work/rootfs/dev /home/runner/work/nexus-os2/nexus-os2/work/rootfs/sys
++ for t in $s
++ echo '== kernel'
+== kernel
++ stage_kernel
++ '[' -n rk3326-powkiddy-rgb20s.dtb ']'
++ '[' '!' -d work/linux ']'
++ mkdir work/linux
++ git -C work/linux init -q
++ git -C work/linux remote add origin https://github.com/torvalds/linux
++ git -C work/linux fetch --depth 1 origin 03e2778d1f11de9260543f969e9e888a1c2bf830
+From https://github.com/torvalds/linux
+ * branch                03e2778d1f11de9260543f969e9e888a1c2bf830 -> FETCH_HEAD
++ git -C work/linux checkout -q FETCH_HEAD
++ for d in 10-default 30-rk3326
+++ ls kernel-patches/10-default/0062-imon-pad-ignore-diagonal.patch kernel-patches/10-default/9900-i915-10bit-hack.patch kernel-patches/10-default/9901-pm-disable-async-suspend-resume-by-default.patch
+++ sort
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/10-default/0062-imon-pad-ignore-diagonal.patch
++ git -C work/linux apply ../../kernel-patches/10-default/0062-imon-pad-ignore-diagonal.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/10-default/9900-i915-10bit-hack.patch
++ git -C work/linux apply ../../kernel-patches/10-default/9900-i915-10bit-hack.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/10-default/9901-pm-disable-async-suspend-resume-by-default.patch
++ git -C work/linux apply ../../kernel-patches/10-default/9901-pm-disable-async-suspend-resume-by-default.patch
++ for d in 10-default 30-rk3326
+++ ls kernel-patches/30-rk3326/0008-mmc-sd-retry-a-failed-resume-after-a-power-cycle.patch kernel-patches/30-rk3326/001-panel-updates.patch kernel-patches/30-rk3326/002-gpiolib-of-legacy-api.patch kernel-patches/30-rk3326/003-input-add-input-polldev-driver.patch kernel-patches/30-rk3326/003-usb-dwc2-gadget-fix-null-deref-on-register-restore.patch kernel-patches/30-rk3326/004-input-drivers.patch kernel-patches/30-rk3326/004-usb-dwc2-skip-pm-callbacks-after-failed-core-reset.patch kernel-patches/30-rk3326/005-unigue-gpio-guid.patch kernel-patches/30-rk3326/007-ogs-panel-timings.patch kernel-patches/30-rk3326/008-esp-8089-wifi.patch kernel-patches/30-rk3326/010-dwc2-track-vbus-supply-state.patch kernel-patches/30-rk3326/023-px30s-tsadc-support.patch kernel-patches/30-rk3326/024-px30s-gpu-power-domain-workaround.patch kernel-patches/30-rk3326/025-px30s-dsi-dphy-timing-table.patch kernel-patches/30-rk3326/026-px30s-cpuinfo-soc-detection.patch kernel-patches/30-rk3326/027-px30s-io-domain-pmuio1.patch kernel-patches/30-rk3326/028-px30s-usb2phy-tuning.patch kernel-patches/30-rk3326/030-pwm-vibra-kick-stuck-boot-state.patch kernel-patches/30-rk3326/031-px30s-suspend-wakeup-config.patch kernel-patches/30-rk3326/032-px30s-otp-read-protocol.patch kernel-patches/30-rk3326/033-px30s-ddrphy-clock-topology.patch kernel-patches/30-rk3326/034-px30s-cru-suspend-resume-restore.patch kernel-patches/30-rk3326/035-dwc2-release-vbus-supply-on-role-switch.patch kernel-patches/30-rk3326/036-px30-dmc-devfreq.patch kernel-patches/30-rk3326/037-px30-dmc-pass-dram-settings-to-bl31.patch kernel-patches/30-rk3326/038-dwc2-no-pullup-on-id-change-without-gadget.patch kernel-patches/30-rk3326/039-drm-rockchip-vop-add-afbc-support-for-px30.patch
+++ sort
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/0008-mmc-sd-retry-a-failed-resume-after-a-power-cycle.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/0008-mmc-sd-retry-a-failed-resume-after-a-power-cycle.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/001-panel-updates.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/001-panel-updates.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/002-gpiolib-of-legacy-api.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/002-gpiolib-of-legacy-api.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/003-input-add-input-polldev-driver.patch
++ cd work/linux
++ patch -p1 -F3 --no-backup-if-mismatch --batch
++ grep -q FAILED /tmp/patch.out
++ echo 'note: kernel-patches/30-rk3326/003-input-add-input-polldev-driver.patch applied with fuzz'
++ tee -a out/patch-notes.log
+note: kernel-patches/30-rk3326/003-input-add-input-polldev-driver.patch applied with fuzz
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/003-usb-dwc2-gadget-fix-null-deref-on-register-restore.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/003-usb-dwc2-gadget-fix-null-deref-on-register-restore.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/004-input-drivers.patch
++ cd work/linux
++ patch -p1 -F3 --no-backup-if-mismatch --batch
++ grep -q FAILED /tmp/patch.out
++ echo 'note: kernel-patches/30-rk3326/004-input-drivers.patch applied with fuzz'
++ tee -a out/patch-notes.log
+note: kernel-patches/30-rk3326/004-input-drivers.patch applied with fuzz
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/004-usb-dwc2-skip-pm-callbacks-after-failed-core-reset.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/004-usb-dwc2-skip-pm-callbacks-after-failed-core-reset.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/005-unigue-gpio-guid.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/005-unigue-gpio-guid.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/007-ogs-panel-timings.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/007-ogs-panel-timings.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/008-esp-8089-wifi.patch
++ cd work/linux
++ patch -p1 -F3 --no-backup-if-mismatch --batch
++ grep -q FAILED /tmp/patch.out
++ echo 'note: kernel-patches/30-rk3326/008-esp-8089-wifi.patch applied with fuzz'
++ tee -a out/patch-notes.log
+note: kernel-patches/30-rk3326/008-esp-8089-wifi.patch applied with fuzz
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/010-dwc2-track-vbus-supply-state.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/010-dwc2-track-vbus-supply-state.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/023-px30s-tsadc-support.patch
++ cd work/linux
++ patch -p1 -F3 --no-backup-if-mismatch --batch
++ grep -q FAILED /tmp/patch.out
++ echo 'note: kernel-patches/30-rk3326/023-px30s-tsadc-support.patch applied with fuzz'
++ tee -a out/patch-notes.log
+note: kernel-patches/30-rk3326/023-px30s-tsadc-support.patch applied with fuzz
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/024-px30s-gpu-power-domain-workaround.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/024-px30s-gpu-power-domain-workaround.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/025-px30s-dsi-dphy-timing-table.patch
++ cd work/linux
++ patch -p1 -F3 --no-backup-if-mismatch --batch
++ grep -q FAILED /tmp/patch.out
++ echo 'note: kernel-patches/30-rk3326/025-px30s-dsi-dphy-timing-table.patch applied with fuzz'
++ tee -a out/patch-notes.log
+note: kernel-patches/30-rk3326/025-px30s-dsi-dphy-timing-table.patch applied with fuzz
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/026-px30s-cpuinfo-soc-detection.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/026-px30s-cpuinfo-soc-detection.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/027-px30s-io-domain-pmuio1.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/027-px30s-io-domain-pmuio1.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/028-px30s-usb2phy-tuning.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/028-px30s-usb2phy-tuning.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/030-pwm-vibra-kick-stuck-boot-state.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/030-pwm-vibra-kick-stuck-boot-state.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/031-px30s-suspend-wakeup-config.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/031-px30s-suspend-wakeup-config.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/032-px30s-otp-read-protocol.patch
++ cd work/linux
++ patch -p1 -F3 --no-backup-if-mismatch --batch
++ grep -q FAILED /tmp/patch.out
++ echo 'note: kernel-patches/30-rk3326/032-px30s-otp-read-protocol.patch applied with fuzz'
++ tee -a out/patch-notes.log
+note: kernel-patches/30-rk3326/032-px30s-otp-read-protocol.patch applied with fuzz
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/033-px30s-ddrphy-clock-topology.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/033-px30s-ddrphy-clock-topology.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/034-px30s-cru-suspend-resume-restore.patch
++ cd work/linux
++ patch -p1 -F3 --no-backup-if-mismatch --batch
++ grep -q FAILED /tmp/patch.out
++ echo 'note: kernel-patches/30-rk3326/034-px30s-cru-suspend-resume-restore.patch applied with fuzz'
++ tee -a out/patch-notes.log
+note: kernel-patches/30-rk3326/034-px30s-cru-suspend-resume-restore.patch applied with fuzz
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/035-dwc2-release-vbus-supply-on-role-switch.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/035-dwc2-release-vbus-supply-on-role-switch.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/036-px30-dmc-devfreq.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/036-px30-dmc-devfreq.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/037-px30-dmc-pass-dram-settings-to-bl31.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/037-px30-dmc-pass-dram-settings-to-bl31.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/038-dwc2-no-pullup-on-id-change-without-gadget.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/038-dwc2-no-pullup-on-id-change-without-gadget.patch
++ for p in $(ls kernel-patches/$d/*.patch | sort)
++ git -C work/linux apply --check ../../kernel-patches/30-rk3326/039-drm-rockchip-vop-add-afbc-support-for-px30.patch
++ git -C work/linux apply ../../kernel-patches/30-rk3326/039-drm-rockchip-vop-add-afbc-support-for-px30.patch
++ cp kernel/dts/retrogame_joypad_s2_f1.dtsi kernel/dts/rk3326-anbernic-rg351m.dts kernel/dts/rk3326-anbernic-rg351v.dts kernel/dts/rk3326-batlexp-g350.dts kernel/dts/rk3326-device-group-r36.dtsi kernel/dts/rk3326-gameconsole-eeclone.dts kernel/dts/rk3326-gameconsole-r33s.dts kernel/dts/rk3326-gameconsole-r36s.dts kernel/dts/rk3326-gameconsole-r3xs.dtsi kernel/dts/rk3326-gameforce-chi.dts kernel/dts/rk3326-magicx-xu-mini-m.dts kernel/dts/rk3326-magicx-xu10.dts kernel/dts/rk3326-odroid-go.dtsi kernel/dts/rk3326-odroid-go2-v11.dts kernel/dts/rk3326-odroid-go2.dts kernel/dts/rk3326-odroid-go3.dts kernel/dts/rk3326-panel-elida-kd35t133.dtsi kernel/dts/rk3326-powkiddy-rgb10.dts kernel/dts/rk3326-powkiddy-rgb10x.dts kernel/dts/rk3326-powkiddy-rgb20s.dts kernel/dts/rk3326.dtsi kernel/dts/rk3326s-gkd-pixel2.dts work/linux/arch/arm64/boot/dts/rockchip/
+++ ls kernel/dts/rk3326-anbernic-rg351m.dts kernel/dts/rk3326-anbernic-rg351v.dts kernel/dts/rk3326-batlexp-g350.dts kernel/dts/rk3326-gameconsole-eeclone.dts kernel/dts/rk3326-gameconsole-r33s.dts kernel/dts/rk3326-gameconsole-r36s.dts kernel/dts/rk3326-gameforce-chi.dts kernel/dts/rk3326-magicx-xu-mini-m.dts kernel/dts/rk3326-magicx-xu10.dts kernel/dts/rk3326-odroid-go2-v11.dts kernel/dts/rk3326-odroid-go2.dts kernel/dts/rk3326-odroid-go3.dts kernel/dts/rk3326-powkiddy-rgb10.dts kernel/dts/rk3326-powkiddy-rgb10x.dts kernel/dts/rk3326-powkiddy-rgb20s.dts kernel/dts/rk3326s-gkd-pixel2.dts
+++ xargs -n1 basename
+++ sed 's/.dts$//'
++ for d in $(ls kernel/dts/*.dts | xargs -n1 basename | sed 's/.dts$//')
++ grep -q rk3326-anbernic-rg351m.dtb work/linux/arch/arm64/boot/dts/rockchip/Makefile
++ for d in $(ls kernel/dts/*.dts | xargs -n1 basename | sed 's/.dts$//')
++ grep -q rk3326-anbernic-rg351v.dtb work/linux/arch/arm64/boot/dts/rockchip/Makefile
++ for d in $(ls kernel/dts/*.dts | xargs -n1 basename | sed 's/.dts$//')
++ grep -q rk3326-batlexp-g350.dtb work/linux/arch/arm64/boot/dts/rockchip/Makefile
++ echo 'dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3326-batlexp-g350.dtb'
++ for d in $(ls kernel/dts/*.dts | xargs -n1 basename | sed 's/.dts$//')
++ grep -q rk3326-gameconsole-eeclone.dtb work/linux/arch/arm64/boot/dts/rockchip/Makefile
++ echo 'dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3326-gameconsole-eeclone.dtb'
++ for d in $(ls kernel/dts/*.dts | xargs -n1 basename | sed 's/.dts$//')
++ grep -q rk3326-gameconsole-r33s.dtb work/linux/arch/arm64/boot/dts/rockchip/Makefile
++ echo 'dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3326-gameconsole-r33s.dtb'
++ for d in $(ls kernel/dts/*.dts | xargs -n1 basename | sed 's/.dts$//')
++ grep -q rk3326-gameconsole-r36s.dtb work/linux/arch/arm64/boot/dts/rockchip/Makefile
++ echo 'dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3326-gameconsole-r36s.dtb'
++ for d in $(ls kernel/dts/*.dts | xargs -n1 basename | sed 's/.dts$//')
++ grep -q rk3326-gameforce-chi.dtb work/linux/arch/arm64/boot/dts/rockchip/Makefile
++ for d in $(ls kernel/dts/*.dts | xargs -n1 basename | sed 's/.dts$//')
++ grep -q rk3326-magicx-xu-mini-m.dtb work/linux/arch/arm64/boot/dts/rockchip/Makefile
++ echo 'dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3326-magicx-xu-mini-m.dtb'
++ for d in $(ls kernel/dts/*.dts | xargs -n1 basename | sed 's/.dts$//')
++ grep -q rk3326-magicx-xu10.dtb work/linux/arch/arm64/boot/dts/rockchip/Makefile
++ echo 'dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3326-magicx-xu10.dtb'
++ for d in $(ls kernel/dts/*.dts | xargs -n1 basename | sed 's/.dts$//')
++ grep -q rk3326-odroid-go2-v11.dtb work/linux/arch/arm64/boot/dts/rockchip/Makefile
++ for d in $(ls kernel/dts/*.dts | xargs -n1 basename | sed 's/.dts$//')
++ grep -q rk3326-odroid-go2.dtb work/linux/arch/arm64/boot/dts/rockchip/Makefile
++ for d in $(ls kernel/dts/*.dts | xargs -n1 basename | sed 's/.dts$//')
++ grep -q rk3326-odroid-go3.dtb work/linux/arch/arm64/boot/dts/rockchip/Makefile
++ for d in $(ls kernel/dts/*.dts | xargs -n1 basename | sed 's/.dts$//')
++ grep -q rk3326-powkiddy-rgb10.dtb work/linux/arch/arm64/boot/dts/rockchip/Makefile
++ echo 'dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3326-powkiddy-rgb10.dtb'
++ for d in $(ls kernel/dts/*.dts | xargs -n1 basename | sed 's/.dts$//')
++ grep -q rk3326-powkiddy-rgb10x.dtb work/linux/arch/arm64/boot/dts/rockchip/Makefile
++ echo 'dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3326-powkiddy-rgb10x.dtb'
++ for d in $(ls kernel/dts/*.dts | xargs -n1 basename | sed 's/.dts$//')
++ grep -q rk3326-powkiddy-rgb20s.dtb work/linux/arch/arm64/boot/dts/rockchip/Makefile
++ echo 'dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3326-powkiddy-rgb20s.dtb'
++ for d in $(ls kernel/dts/*.dts | xargs -n1 basename | sed 's/.dts$//')
++ grep -q rk3326s-gkd-pixel2.dtb work/linux/arch/arm64/boot/dts/rockchip/Makefile
++ echo 'dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3326s-gkd-pixel2.dtb'
++ cp kernel/nexus_defconfig work/linux/arch/arm64/configs/
++ make -C work/linux ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- nexus_defconfig
+make: Entering directory '/home/runner/work/nexus-os2/nexus-os2/work/linux'
+  HOSTCC  scripts/basic/fixdep
+  HOSTCC  scripts/kconfig/conf.o
+  HOSTCC  scripts/kconfig/confdata.o
+  HOSTCC  scripts/kconfig/expr.o
+  LEX     scripts/kconfig/lexer.lex.c
+  YACC    scripts/kconfig/parser.tab.[ch]
+  HOSTCC  scripts/kconfig/lexer.lex.o
+  HOSTCC  scripts/kconfig/menu.o
+  HOSTCC  scripts/kconfig/parser.tab.o
+  HOSTCC  scripts/kconfig/preprocess.o
+  HOSTCC  scripts/kconfig/symbol.o
+  HOSTCC  scripts/kconfig/util.o
+  HOSTLD  scripts/kconfig/conf
+#
+# configuration written to .config
+#
+make: Leaving directory '/home/runner/work/nexus-os2/nexus-os2/work/linux'
+++ nproc
++ make -C work/linux ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j4 Image dtbs modules
+make: Entering directory '/home/runner/work/nexus-os2/nexus-os2/work/linux'
+  WRAP    arch/arm64/include/generated/uapi/asm/errno.h
+  WRAP    arch/arm64/include/generated/uapi/asm/kvm_para.h
+  UPD     include/generated/uapi/linux/version.h
+  WRAP    arch/arm64/include/generated/uapi/asm/ioctl.h
+  WRAP    arch/arm64/include/generated/uapi/asm/ioctls.h
+  WRAP    arch/arm64/include/generated/uapi/asm/ipcbuf.h
+  WRAP    arch/arm64/include/generated/uapi/asm/msgbuf.h
+  WRAP    arch/arm64/include/generated/uapi/asm/poll.h
+  WRAP    arch/arm64/include/generated/uapi/asm/resource.h
+  WRAP    arch/arm64/include/generated/uapi/asm/sembuf.h
+  WRAP    arch/arm64/include/generated/uapi/asm/shmbuf.h
+  HOSTCC  scripts/dtc/dtc.o
+  WRAP    arch/arm64/include/generated/uapi/asm/siginfo.h
+  WRAP    arch/arm64/include/generated/uapi/asm/socket.h
+  WRAP    arch/arm64/include/generated/uapi/asm/sockios.h
+  UPD     include/config/kernel.release
+  WRAP    arch/arm64/include/generated/uapi/asm/stat.h
+  WRAP    arch/arm64/include/generated/uapi/asm/swab.h
+  UPD     include/generated/compile.h
+  WRAP    arch/arm64/include/generated/uapi/asm/termbits.h
+  WRAP    arch/arm64/include/generated/uapi/asm/termios.h
+  HOSTCC  scripts/dtc/flattree.o
+  HOSTCC  scripts/dtc/fstree.o
+  WRAP    arch/arm64/include/generated/uapi/asm/types.h
+  SYSHDR  arch/arm64/include/generated/uapi/asm/unistd_64.h
+  HOSTCC  scripts/dtc/data.o
+  UPD     include/generated/utsrelease.h
+  HOSTCC  scripts/dtc/livetree.o
+  WRAP    arch/arm64/include/generated/asm/early_ioremap.h
+  WRAP    arch/arm64/include/generated/asm/fprobe.h
+  WRAP    arch/arm64/include/generated/asm/mcs_spinlock.h
+  WRAP    arch/arm64/include/generated/asm/mmzone.h
+  WRAP    arch/arm64/include/generated/asm/qrwlock.h
+  WRAP    arch/arm64/include/generated/asm/qspinlock.h
+  WRAP    arch/arm64/include/generated/asm/parport.h
+  WRAP    arch/arm64/include/generated/asm/user.h
+  WRAP    arch/arm64/include/generated/asm/delay.h
+  WRAP    arch/arm64/include/generated/asm/div64.h
+  WRAP    arch/arm64/include/generated/asm/dma-mapping.h
+  WRAP    arch/arm64/include/generated/asm/dma.h
+  WRAP    arch/arm64/include/generated/asm/emergency-restart.h
+  WRAP    arch/arm64/include/generated/asm/hw_irq.h
+  WRAP    arch/arm64/include/generated/asm/irq_regs.h
+  WRAP    arch/arm64/include/generated/asm/kdebug.h
+  WRAP    arch/arm64/include/generated/asm/kmap_size.h
+  WRAP    arch/arm64/include/generated/asm/local.h
+  WRAP    arch/arm64/include/generated/asm/local64.h
+  WRAP    arch/arm64/include/generated/asm/mmiowb.h
+  WRAP    arch/arm64/include/generated/asm/msi.h
+  WRAP    arch/arm64/include/generated/asm/serial.h
+  WRAP    arch/arm64/include/generated/asm/softirq_stack.h
+  WRAP    arch/arm64/include/generated/asm/switch_to.h
+  WRAP    arch/arm64/include/generated/asm/trace_clock.h
+  WRAP    arch/arm64/include/generated/asm/unwind_user.h
+  WRAP    arch/arm64/include/generated/asm/vga.h
+  WRAP    arch/arm64/include/generated/asm/video.h
+  SYSTBL  arch/arm64/include/generated/asm/syscall_table_32.h
+  SYSTBL  arch/arm64/include/generated/asm/syscall_table_64.h
+  SYSHDR  arch/arm64/include/generated/asm/unistd_32.h
+  SYSHDR  arch/arm64/include/generated/asm/unistd_compat_32.h
+  HOSTCC  scripts/dtc/treesource.o
+  HOSTCC  scripts/dtc/srcpos.o
+  HOSTCC  scripts/dtc/checks.o
+  HOSTCC  scripts/dtc/util.o
+  LEX     scripts/dtc/dtc-lexer.lex.c
+  YACC    scripts/dtc/dtc-parser.tab.[ch]
+  HOSTCC  scripts/dtc/libfdt/fdt.o
+  HOSTCC  scripts/dtc/libfdt/fdt_ro.o
+  HOSTCC  scripts/dtc/libfdt/fdt_wip.o
+  HOSTCC  scripts/dtc/libfdt/fdt_sw.o
+  HOSTCC  scripts/dtc/libfdt/fdt_rw.o
+  HOSTCC  scripts/dtc/libfdt/fdt_strerror.o
+  HOSTCC  scripts/dtc/libfdt/fdt_empty_tree.o
+  HOSTCC  scripts/dtc/libfdt/fdt_addresses.o
+  HOSTCC  scripts/dtc/libfdt/fdt_overlay.o
+  HOSTCC  scripts/dtc/fdtoverlay.o
+  HOSTCC  scripts/dtc/dtc-lexer.lex.o
+  HOSTCC  scripts/dtc/dtc-parser.tab.o
+  HOSTLD  scripts/dtc/fdtoverlay
+  HOSTLD  scripts/dtc/dtc
+  HOSTCC  scripts/kallsyms
+  HOSTCC  scripts/genksyms/genksyms.o
+  YACC    scripts/genksyms/parse.tab.[ch]
+  HOSTCC  scripts/sorttable.o
+  LEX     scripts/genksyms/lex.lex.c
+  HOSTCC  scripts/elf-parse.o
+  HOSTCC  scripts/genksyms/parse.tab.o
+  DTC     arch/arm64/boot/dts/rockchip/px30-cobra-ltk050h3146w-a2.dtb
+  DTC     arch/arm64/boot/dts/rockchip/px30-cobra-ltk050h3146w.dtb
+  HOSTCC  scripts/genksyms/lex.lex.o
+  DTC     arch/arm64/boot/dts/rockchip/px30-cobra-ltk050h3148w.dtb
+  DTC     arch/arm64/boot/dts/rockchip/px30-cobra-ltk500hd1829.dtb
+  HOSTCC  scripts/asn1_compiler
+  DTC     arch/arm64/boot/dts/rockchip/px30-evb.dtb
+  DTC     arch/arm64/boot/dts/rockchip/px30-engicam-px30-core-ctouch2.dtb
+  DTC     arch/arm64/boot/dts/rockchip/px30-engicam-px30-core-ctouch2-of10.dtb
+  DTC     arch/arm64/boot/dts/rockchip/px30-engicam-px30-core-edimm2.2.dtb
+  DTC     arch/arm64/boot/dts/rockchip/px30-firefly-jd4-core-mb.dtb
+  DTC     arch/arm64/boot/dts/rockchip/px30-pp1516-ltk050h3146w-a2.dtb
+  DTC     arch/arm64/boot/dts/rockchip/px30-pp1516-ltk050h3148w.dtb
+  DTC     arch/arm64/boot/dts/rockchip/px30-ringneck-haikou.dtb
+  DTC     arch/arm64/boot/dts/rockchip/px30-ringneck-haikou-lvds-9904379.dtbo
+  DTC     arch/arm64/boot/dts/rockchip/px30-ringneck-haikou-video-demo.dtbo
+  DTC     arch/arm64/boot/dts/rockchip/rk3308-bpi-p2-pro.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3308-evb.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3308-roc-cc.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3308-rock-pi-s.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3308-rock-s0.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3308-sakurapi-rk3308b.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3318-a95x-z2.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3326-anbernic-rg351m.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3326-anbernic-rg351v.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3326-gameforce-chi.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3326-odroid-go2.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3326-odroid-go2-v11.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3326-odroid-go3.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3328-a1.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3328-evb.dtb
+  HOSTLD  scripts/genksyms/genksyms
+  DTC     arch/arm64/boot/dts/rockchip/rk3328-nanopi-r2c.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3328-nanopi-r2c-plus.dtb
+  HOSTLD  scripts/sorttable
+  DTC     arch/arm64/boot/dts/rockchip/rk3328-nanopi-r2s.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3328-nanopi-r2s-plus.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3328-orangepi-r1-plus.dtb
+  GEN     arch/arm64/include/generated/asm/cpucap-defs.h
+  GEN     arch/arm64/include/generated/asm/kernel-hwcap.h
+  DTC     arch/arm64/boot/dts/rockchip/rk3328-orangepi-r1-plus-lts.dtb
+  GEN     arch/arm64/include/generated/asm/sysreg-defs.h
+  DTC     arch/arm64/boot/dts/rockchip/rk3328-rock64.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3328-rock-pi-e.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3328-roc-cc.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3328-roc-pc.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3368-evb-act8846.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3368-geekbox.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3368-lba3368.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3368-lion-haikou.dtb
+  CC      scripts/mod/empty.o
+  DTC     arch/arm64/boot/dts/rockchip/rk3368-lion-haikou-video-demo.dtbo
+  DTC     arch/arm64/boot/dts/rockchip/rk3368-orion-r68-meta.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3368-px5-evb.dtb
+  HOSTCC  scripts/mod/mk_elfconfig
+  CC      scripts/mod/devicetable-offsets.s
+  DTC     arch/arm64/boot/dts/rockchip/rk3368-r88.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-eaidk-610.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-evb.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-evb-ind.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-ficus.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-firefly.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-gru-bob.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-gru-kevin.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-gru-scarlet-dumo.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-gru-scarlet-inx.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-gru-scarlet-kd.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-hugsun-x99.dtb
+  UPD     scripts/mod/devicetable-offsets.h
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-khadas-edge.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-khadas-edge-captain.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-khadas-edge-v.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-kobol-helios64.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-leez-p710.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-nanopc-t4.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-nanopc-t4-hd702e.dtbo
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-nanopi-m4.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-nanopi-m4b.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-nanopi-neo4.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-nanopi-r4s.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-nanopi-r4s-enterprise.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-orangepi.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-pinebook-pro.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-pinephone-pro.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-puma-haikou.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-puma-haikou-video-demo.dtbo
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-roc-pc.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-roc-pc-mezzanine.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-roc-pc-plus.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-rock-4c-plus.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-rock-4se.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-rock-pi-4a.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-rock-pi-4a-plus.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-rock-pi-4b.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-rock-pi-4b-plus.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-rock-pi-4c.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-rock960.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-rockpro64-v2.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-rockpro64.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-rockpro64-screen.dtbo
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-sapphire.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399-sapphire-excavator.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3399pro-rock-pi-n10.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3528-armsom-sige1.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3528-nanopi-zero2.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3528-radxa-e20c.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3528-rock-2a.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3528-rock-2f.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3562-evb2-v10.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-anbernic-rg-arc-d.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-anbernic-rg-arc-s.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-anbernic-rg353p.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-anbernic-rg353ps.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-anbernic-rg353v.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-anbernic-rg353vs.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-anbernic-rg503.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-odroid-m1s.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-onething-edge-cube.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-orangepi-3b-v1.1.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-orangepi-3b-v2.1.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-pinenote-v1.1.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-pinenote-v1.2.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-pinetab2-v0.1.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-pinetab2-v2.0.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-powkiddy-rgb10max3.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-powkiddy-rgb20sx.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-powkiddy-rgb30.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-powkiddy-rk2023.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-powkiddy-x55.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-qnap-ts133.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-qnap-ts133-pcb-13.dtbo
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-quartz64-a.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-quartz64-b.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-radxa-cm3-io.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-radxa-zero-3e.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-radxa-zero-3w.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-roc-pc.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-rock-3c.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-soquartz-blade.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-soquartz-cm4.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-soquartz-model-a.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-box-demo.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-lckfb-tspi.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-lubancat-1.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-nanopi-r3s.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-bigtreetech-cb2-manta.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-bigtreetech-pi2.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-tinker-board-3.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3566-tinker-board-3s.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-9tripod-x3568-v4.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-anbernic-rg-ds.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-bpi-r2-pro.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-easepi-r1.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-evb1-v10.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-fastrhino-r66s.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-fastrhino-r68s.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-hinlink-h66k.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-hinlink-h68k.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-lubancat-2.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-mecsbc.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-nanopi-r5c.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-nanopi-r5s.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-odroid-m1.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-photonicat.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-qnap-ts233.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-qnap-ts233-pcb-12-11.dtbo
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-qnap-ts433.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-qnap-ts433-pcb-12-10.dtbo
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-radxa-cm3j-rpi-cm4.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-radxa-e25.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-roc-pc.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-rock-3a.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-rock-3b.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-wolfvision-pf5.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-wolfvision-pf5-display-vz.dtbo
+  DTC     arch/arm64/boot/dts/rockchip/rk3568-wolfvision-pf5-io-expander.dtbo
+  DTC     arch/arm64/boot/dts/rockchip/rk3576-100ask-dshanpi-a1.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3576-armsom-sige5.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3576-armsom-sige5-v1.2-wifibt.dtbo
+  DTC     arch/arm64/boot/dts/rockchip/rk3576-evb1-v10.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3576-evb1-v10-pcie1.dtbo
+  DTC     arch/arm64/boot/dts/rockchip/rk3576-evb2-v10.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3576-khadas-edge-2l.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3576-luckfox-omni3576.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3576-nanopi-m5.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3576-nanopi-r76s.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3576-roc-pc.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3576-rock-4d.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3582-radxa-e52c.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-armsom-sige7.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-armsom-w3.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-coolpi-cm5-evb.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-coolpi-cm5-genbook.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-edgeble-neu6a-io.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-edgeble-neu6a-wifi.dtbo
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-edgeble-neu6b-io.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-evb1-v10.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-evb2-v10.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-firefly-itx-3588j.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-friendlyelec-cm3588-nas.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-h96-max-v58.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-jaguar.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-jaguar-ethernet-switch.dtbo
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-jaguar-pre-ict-tester.dtbo
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-mnt-reform2.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-nanopc-t6.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-nanopc-t6-lts.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-ok3588-c.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-orangepi-5-max.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-orangepi-5-plus.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-orangepi-5-ultra.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-quartzpro64.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-roc-rt.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-rock-5-itx.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-rock-5b.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-rock-5b-pcie-ep.dtbo
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-rock-5b-pcie-srns.dtbo
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-rock-5b-plus.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-rock-5t.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-tiger-haikou.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-tiger-haikou-video-demo.dtbo
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-toybrick-x0.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588-turing-rk1.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588s-coolpi-4b.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588s-evb1-v10.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588s-gameforce-ace.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588s-indiedroid-nova.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588s-khadas-edge2.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588s-nanopi-r6s.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588s-nanopi-r6c.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588s-odroid-m2.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588s-orangepi-5.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588s-orangepi-5b.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588s-orangepi-cm5-base.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588s-radxa-cm5-io.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588s-roc-pc.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588s-rock-5a.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3588s-rock-5c.dtb
+  OVL     arch/arm64/boot/dts/rockchip/px30-ringneck-haikou-haikou-lvds-9904379.dtb
+  OVL     arch/arm64/boot/dts/rockchip/px30-ringneck-haikou-haikou-video-demo.dtb
+  OVL     arch/arm64/boot/dts/rockchip/rk3399-nanopc-t4-hd702e.dtb
+  OVL     arch/arm64/boot/dts/rockchip/rk3368-lion-haikou-haikou-video-demo.dtb
+  OVL     arch/arm64/boot/dts/rockchip/rk3399-puma-haikou-haikou-video-demo.dtb
+  OVL     arch/arm64/boot/dts/rockchip/rk3399-rockpro64-screen.dtb
+  OVL     arch/arm64/boot/dts/rockchip/rk3399-rockpro64-v2-screen.dtb
+  OVL     arch/arm64/boot/dts/rockchip/rk3566-qnap-ts133-pcb-13.dtb
+  OVL     arch/arm64/boot/dts/rockchip/rk3568-qnap-ts233-pcb-12-11.dtb
+  OVL     arch/arm64/boot/dts/rockchip/rk3568-qnap-ts433-pcb-12-10.dtb
+  OVL     arch/arm64/boot/dts/rockchip/rk3568-wolfvision-pf5-vz-2-uhd.dtb
+  OVL     arch/arm64/boot/dts/rockchip/rk3576-armsom-sige5-v1.2-wifibt.dtb
+  OVL     arch/arm64/boot/dts/rockchip/rk3576-evb1-v10-pcie1.dtb
+  OVL     arch/arm64/boot/dts/rockchip/rk3588-edgeble-neu6a-wifi.dtb
+  OVL     arch/arm64/boot/dts/rockchip/rk3588-edgeble-neu6b-wifi.dtb
+  OVL     arch/arm64/boot/dts/rockchip/rk3588-jaguar-ethernet-switch.dtb
+  OVL     arch/arm64/boot/dts/rockchip/rk3588-jaguar-pre-ict-tester.dtb
+  OVL     arch/arm64/boot/dts/rockchip/rk3588-rock-5b-pcie-ep.dtb
+  OVL     arch/arm64/boot/dts/rockchip/rk3588-rock-5b-pcie-srns.dtb
+  OVL     arch/arm64/boot/dts/rockchip/rk3588-tiger-haikou-haikou-video-demo.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3326-batlexp-g350.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3326-gameconsole-eeclone.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r33s.dtb
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r3xs.dtsi:195.3-13: Warning (reg_format): /dsi@ff450000/panel@0:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+arch/arm64/boot/dts/rockchip/rk3326-batlexp-g350.dtb: Warning (pci_device_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-batlexp-g350.dtb: Warning (pci_device_bus_num): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-batlexp-g350.dtb: Warning (i2c_bus_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-batlexp-g350.dtb: Warning (spi_bus_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r3xs.dtsi:194.28-204.4: Warning (avoid_default_addr_size): /dsi@ff450000/panel@0: Relying on default #address-cells value
+  also defined at arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r3xs.dtsi:216.19-220.3
+  also defined at arch/arm64/boot/dts/rockchip/rk3326-batlexp-g350.dts:92.28-137.4
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r3xs.dtsi:194.28-204.4: Warning (avoid_default_addr_size): /dsi@ff450000/panel@0: Relying on default #size-cells value
+  also defined at arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r3xs.dtsi:216.19-220.3
+  also defined at arch/arm64/boot/dts/rockchip/rk3326-batlexp-g350.dts:92.28-137.4
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-eeclone.dts:460.9-19: Warning (reg_format): /dsi@ff450000/panel@0:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-eeclone.dtb: Warning (pci_device_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-eeclone.dtb: Warning (pci_device_bus_num): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-eeclone.dtb: Warning (i2c_bus_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-eeclone.dtb: Warning (spi_bus_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-eeclone.dts:456.31-471.7: Warning (avoid_default_addr_size): /dsi@ff450000/panel@0: Relying on default #address-cells value
+  also defined at arch/arm64/boot/dts/rockchip/rk3326-gameconsole-eeclone.dts:921.19-963.3
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-eeclone.dts:456.31-471.7: Warning (avoid_default_addr_size): /dsi@ff450000/panel@0: Relying on default #size-cells value
+  also defined at arch/arm64/boot/dts/rockchip/rk3326-gameconsole-eeclone.dts:921.19-963.3
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r3xs.dtsi:195.3-13: Warning (reg_format): /dsi@ff450000/panel@0:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r33s.dtb: Warning (pci_device_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r33s.dtb: Warning (pci_device_bus_num): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r33s.dtb: Warning (i2c_bus_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r33s.dtb: Warning (spi_bus_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r3xs.dtsi:194.28-204.4: Warning (avoid_default_addr_size): /dsi@ff450000/panel@0: Relying on default #address-cells value
+  also defined at arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r3xs.dtsi:216.19-220.3
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r3xs.dtsi:194.28-204.4: Warning (avoid_default_addr_size): /dsi@ff450000/panel@0: Relying on default #size-cells value
+  also defined at arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r3xs.dtsi:216.19-220.3
+  DTC     arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r36s.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3326-magicx-xu-mini-m.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3326-magicx-xu10.dtb
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r3xs.dtsi:195.3-13: Warning (reg_format): /dsi@ff450000/panel@0:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r36s.dtb: Warning (pci_device_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r36s.dtb: Warning (pci_device_bus_num): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r36s.dtb: Warning (i2c_bus_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r36s.dtb: Warning (spi_bus_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r3xs.dtsi:194.28-204.4: Warning (avoid_default_addr_size): /dsi@ff450000/panel@0: Relying on default #address-cells value
+  also defined at arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r3xs.dtsi:216.19-220.3
+arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r3xs.dtsi:194.28-204.4: Warning (avoid_default_addr_size): /dsi@ff450000/panel@0: Relying on default #size-cells value
+  also defined at arch/arm64/boot/dts/rockchip/rk3326-gameconsole-r3xs.dtsi:216.19-220.3
+arch/arm64/boot/dts/rockchip/rk3326-magicx-xu10.dts:445.9-19: Warning (reg_format): /dsi@ff450000/panel@0:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+arch/arm64/boot/dts/rockchip/rk3326-magicx-xu-mini-m.dtb: Warning (pci_device_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-magicx-xu-mini-m.dtb: Warning (pci_device_bus_num): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-magicx-xu-mini-m.dtb: Warning (i2c_bus_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-magicx-xu-mini-m.dtb: Warning (spi_bus_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-magicx-xu10.dts:441.31-456.7: Warning (avoid_default_addr_size): /dsi@ff450000/panel@0: Relying on default #address-cells value
+  also defined at arch/arm64/boot/dts/rockchip/rk3326-magicx-xu-mini-m.dts:19.28-68.4
+arch/arm64/boot/dts/rockchip/rk3326-magicx-xu10.dts:441.31-456.7: Warning (avoid_default_addr_size): /dsi@ff450000/panel@0: Relying on default #size-cells value
+  also defined at arch/arm64/boot/dts/rockchip/rk3326-magicx-xu-mini-m.dts:19.28-68.4
+  DTC     arch/arm64/boot/dts/rockchip/rk3326-powkiddy-rgb10.dtb
+arch/arm64/boot/dts/rockchip/rk3326-magicx-xu10.dts:445.9-19: Warning (reg_format): /dsi@ff450000/panel@0:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+arch/arm64/boot/dts/rockchip/rk3326-magicx-xu10.dtb: Warning (pci_device_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-magicx-xu10.dtb: Warning (pci_device_bus_num): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-magicx-xu10.dtb: Warning (i2c_bus_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-magicx-xu10.dtb: Warning (spi_bus_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-magicx-xu10.dts:441.31-456.7: Warning (avoid_default_addr_size): /dsi@ff450000/panel@0: Relying on default #address-cells value
+arch/arm64/boot/dts/rockchip/rk3326-magicx-xu10.dts:441.31-456.7: Warning (avoid_default_addr_size): /dsi@ff450000/panel@0: Relying on default #size-cells value
+  DTC     arch/arm64/boot/dts/rockchip/rk3326-powkiddy-rgb10x.dtb
+  DTC     arch/arm64/boot/dts/rockchip/rk3326-powkiddy-rgb20s.dtb
+arch/arm64/boot/dts/rockchip/rk3326-powkiddy-rgb10.dts:175.3-13: Warning (reg_format): /mmc@ff380000/wifi@1:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+arch/arm64/boot/dts/rockchip/rk3326-powkiddy-rgb10.dtb: Warning (pci_device_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-powkiddy-rgb10.dtb: Warning (pci_device_bus_num): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-powkiddy-rgb10.dtb: Warning (i2c_bus_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-powkiddy-rgb10.dtb: Warning (spi_bus_reg): Failed prerequisite 'reg_format'
+arch/arm64/boot/dts/rockchip/rk3326-powkiddy-rgb10.dts:173.18-177.4: Warning (avoid_default_addr_size): /mmc@ff380000/wifi@1: Relying on default #address-cells value
+arch/arm64/boot/dts/rockchip/rk3326-powkiddy-rgb10.dts:173.18-177.4: Warning (avoid_default_addr_size): /mmc@ff380000/wifi@1: Relying on default #size-cells value
+  DTC     arch/arm64/boot/dts/rockchip/rk3326s-gkd-pixel2.dtb
+  MKELF   scripts/mod/elfconfig.h
+  HOSTCC  scripts/mod/modpost.o
+  HOSTCC  scripts/mod/file2alias.o
+  HOSTCC  scripts/mod/sumversion.o
+  HOSTCC  scripts/mod/symsearch.o
+  HOSTLD  scripts/mod/modpost
+  CC      kernel/bounds.s
+  CHKSHA1 include/linux/atomic/atomic-arch-fallback.h
+  CHKSHA1 include/linux/atomic/atomic-instrumented.h
+  CHKSHA1 include/linux/atomic/atomic-long.h
+  UPD     include/generated/timeconst.h
+  UPD     include/generated/bounds.h
+  CC      arch/arm64/kernel/asm-offsets.s
+  UPD     include/generated/asm-offsets.h
+  CC      kernel/sched/rq-offsets.s
+  UPD     include/generated/rq-offsets.h
+  CALL    scripts/checksyscalls.sh 
+  LDS     arch/arm64/kernel/vdso/vdso.lds
+  CC      arch/arm64/kernel/vdso/vgettimeofday.o
+  AS      arch/arm64/kernel/vdso/note.o
+  AS      arch/arm64/kernel/vdso/sigreturn.o
+  CC      arch/arm64/kernel/vdso/vgetrandom.o
+  AS      arch/arm64/kernel/vdso/vgetrandom-chacha.o
+  LD      arch/arm64/kernel/vdso/vdso.so.dbg
+  VDSOSYM include/generated/vdso-offsets.h
+  OBJCOPY arch/arm64/kernel/vdso/vdso.so
+  LDS     scripts/module.lds
+  HOSTCC  usr/gen_init_cpio
+  CC      init/main.o
+  CC      arch/arm64/kernel/pi/idreg-override.o
+  CC      kernel/sched/core.o
+  GEN     usr/initramfs_data.cpio
+  usr/gen_initramfs.sh: Cannot open '@INITRAMFS_SOURCE@'
+make[3]: *** [usr/Makefile:76: usr/initramfs_data.cpio] Error 1
+make[2]: *** [scripts/Makefile.build:548: usr] Error 2
+make[2]: *** Waiting for unfinished jobs....
+  CC      arch/arm64/mm/dma-mapping.o
+  HOSTCC  arch/arm64/kernel/pi/relacheck
+  CC      arch/arm64/kernel/pi/map_kernel.o
+  CC      arch/arm64/mm/extable.o
+  CC      arch/arm64/mm/fault.o
+  CC      arch/arm64/kernel/pi/map_range.o
+  UPD     init/utsversion-tmp.h
+  CC      init/do_mounts.o
+  CC      arch/arm64/kernel/pi/lib-fdt.o
+  CC      arch/arm64/mm/init.o
+  CC      arch/arm64/kernel/pi/lib-fdt_ro.o
+  CC      arch/arm64/kernel/pi/relocate.o
+  CC      init/do_mounts_initrd.o
+  OBJCOPY arch/arm64/kernel/pi/idreg-override.pi.o
+  OBJCOPY arch/arm64/kernel/pi/map_kernel.pi.o
+  OBJCOPY arch/arm64/kernel/pi/map_range.pi.o
+  OBJCOPY arch/arm64/kernel/pi/lib-fdt.pi.o
+  OBJCOPY arch/arm64/kernel/pi/lib-fdt_ro.pi.o
+  OBJCOPY arch/arm64/kernel/pi/relocate.pi.o
+  AR      arch/arm64/kernel/pi/built-in.a
+  AR      arch/arm64/kernel/probes/built-in.a
+  CC      arch/arm64/kernel/debug-monitors.o
+  CC      kernel/sched/fair.o
+  CC      init/initramfs.o
+  AS      arch/arm64/mm/cache.o
+  AS      arch/arm64/kernel/entry.o
+  CC      arch/arm64/mm/copypage.o
+  CC      arch/arm64/kernel/irq.o
+  CC      arch/arm64/kernel/fpsimd.o
+  CC      arch/arm64/mm/flush.o
+  CC      init/calibrate.o
+  CC      init/init_task.o
+  CC      arch/arm64/kernel/entry-common.o
+  CC      arch/arm64/mm/ioremap.o
+  CC      init/version.o
+  CC      kernel/sched/build_policy.o
+  CC      arch/arm64/mm/mmap.o
+  AS      arch/arm64/kernel/entry-fpsimd.o
+  CC      arch/arm64/kernel/process.o
+  AR      init/built-in.a
+  CC      arch/arm64/net/bpf_jit_comp.o
+  CC      arch/arm64/mm/pgd.o
+  CC      arch/arm64/mm/mem_encrypt.o
+  CC      arch/arm64/kernel/ptrace.o
+  CC      arch/arm64/mm/mmu.o
+  AS      arch/arm64/net/bpf_timed_may_goto.o
+  AR      arch/arm64/net/built-in.a
+  CC      arch/arm64/kernel/setup.o
+  CC      arch/arm64/mm/context.o
+  CC      kernel/sched/build_utility.o
+  CC      arch/arm64/kernel/signal.o
+  CC      arch/arm64/crypto/ghash-ce-glue.o
+  AS      arch/arm64/mm/proc.o
+  CC      arch/arm64/mm/pageattr.o
+  AS      arch/arm64/crypto/ghash-ce-core.o
+  CC      arch/arm64/crypto/aes-ce-ccm-glue.o
+  CC      arch/arm64/mm/fixmap.o
+  CC      arch/arm64/kernel/sys.o
+  AS      arch/arm64/crypto/aes-ce-ccm-core.o
+  CC      arch/arm64/mm/contpte.o
+  CC      arch/arm64/crypto/aes-glue-ce.o
+  CC      arch/arm64/kernel/stacktrace.o
+  CC      arch/arm64/crypto/aes-glue-neon.o
+  CC      arch/arm64/mm/hugetlbpage.o
+  CC      arch/arm64/kernel/time.o
+  AS      arch/arm64/crypto/aes-neonbs-core.o
+  CC      arch/arm64/crypto/aes-neonbs-glue.o
+  AR      kernel/sched/built-in.a
+  CC      kernel/locking/mutex.o
+  CC      arch/arm64/mm/trans_pgd.o
+  CC      arch/arm64/kernel/traps.o
+  AR      arch/arm64/crypto/built-in.a
+  AS      arch/arm64/mm/trans_pgd-asm.o
+  CC      kernel/power/qos.o
+  CC      arch/arm64/mm/gcs.o
+  CC      arch/arm64/kernel/io.o
+  CC      kernel/locking/semaphore.o
+  AR      arch/arm64/mm/built-in.a
+  CC      kernel/printk/printk.o
+  CC      kernel/power/main.o
+  CC      arch/arm64/kernel/vdso.o
+  AS      arch/arm64/kernel/hyp-stub.o
+  CC      kernel/locking/rwsem.o
+  CC      arch/arm64/kernel/psci.o
+  CC      arch/arm64/kernel/cpu_ops.o
+  CC      kernel/power/console.o
+  CC      kernel/locking/percpu-rwsem.o
+  CC      arch/arm64/kernel/return_address.o
+  CC      kernel/printk/printk_safe.o
+  CC      kernel/power/process.o
+  CC      kernel/locking/spinlock.o
+  CC      arch/arm64/kernel/cpuinfo.o
+  CC      kernel/printk/nbcon.o
+  CC      kernel/power/suspend.o
+  CC      arch/arm64/kernel/cpu_errata.o
+  CC      kernel/locking/osq_lock.o
+  CC      kernel/locking/qspinlock.o
+  CC      kernel/printk/printk_ringbuffer.o
+  CC      arch/arm64/kernel/cpufeature.o
+  CC      kernel/printk/sysctl.o
+  CC      kernel/power/hibernate.o
+  CC      kernel/locking/rtmutex_api.o
+  AR      kernel/printk/built-in.a
+  CC      arch/arm64/kernel/alternative.o
+  CC      kernel/locking/qrwlock.o
+  CC      kernel/power/snapshot.o
+  CC      kernel/irq/irqdesc.o
+  CC      arch/arm64/kernel/cacheinfo.o
+  AR      kernel/locking/built-in.a
+  CC      kernel/power/swap.o
+  CC      kernel/power/poweroff.o
+  CC      arch/arm64/kernel/smp.o
+  CC      kernel/irq/handle.o
+  CC      arch/arm64/kernel/smp_spin_table.o
+  CC      kernel/power/energy_model.o
+  CC      kernel/rcu/update.o
+  CC      kernel/irq/manage.o
+  CC      arch/arm64/kernel/topology.o
+  CC      kernel/power/em_netlink_autogen.o
+  AS      arch/arm64/kernel/smccc-call.o
+  CC      arch/arm64/kernel/syscall.o
+  CC      kernel/rcu/sync.o
+  CC      kernel/power/em_netlink.o
+  CC      kernel/rcu/srcutree.o
+  CC      kernel/irq/spurious.o
+  CC      arch/arm64/kernel/proton-pack.o
+  CC      kernel/irq/resend.o
+  AR      kernel/power/built-in.a
+  AR      kernel/livepatch/built-in.a
+  AR      kernel/liveupdate/built-in.a
+  CC      kernel/dma/mapping.o
+  CC      kernel/irq/chip.o
+  CC      arch/arm64/kernel/idle.o
+  CC      kernel/rcu/tree.o
+  CC      arch/arm64/kernel/patching.o
+  CC      kernel/dma/direct.o
+  CC      arch/arm64/kernel/rsi.o
+  CC      kernel/irq/dummychip.o
+  CC      kernel/dma/ops_helpers.o
+  CC      arch/arm64/kernel/jump_label.o
+  CC      arch/arm64/kernel/sys32.o
+  CC      kernel/irq/devres.o
+  CC      kernel/dma/contiguous.o
+  CC      arch/arm64/kernel/signal32.o
+  CC      kernel/rcu/rcu_segcblist.o
+  CC      kernel/irq/kexec.o
+  CC      kernel/dma/coherent.o
+  AR      kernel/rcu/built-in.a
+  CC      kernel/entry/common.o
+  CC      kernel/irq/generic-chip.o
+  CC      arch/arm64/kernel/sys_compat.o
+  CC      kernel/dma/swiotlb.o
+  AR      kernel/entry/built-in.a
+  AR      kernel/unwind/built-in.a
+  CC      kernel/module/main.o
+  AS      arch/arm64/kernel/sigreturn32.o
+  AS      arch/arm64/kernel/kuser32.o
+  CC      arch/arm64/kernel/module.o
+  CC      kernel/irq/autoprobe.o
+  CC      kernel/dma/pool.o
+  CC      arch/arm64/kernel/module-plts.o
+  CC      kernel/dma/remap.o
+  CC      kernel/irq/irqdomain.o
+  CC      arch/arm64/kernel/perf_regs.o
+  AR      kernel/dma/built-in.a
+  CC      kernel/module/strict_rwx.o
+  CC      arch/arm64/kernel/perf_callchain.o
+  CC      kernel/irq/proc.o
+  CC      kernel/module/kmod.o
+  CC      kernel/time/time.o
+  CC      arch/arm64/kernel/hw_breakpoint.o
+  CC      kernel/irq/cpuhotplug.o
+  CC      kernel/irq/pm.o
+  CC      kernel/module/tree_lookup.o
+  AS      arch/arm64/kernel/sleep.o
+  CC      arch/arm64/kernel/suspend.o
+  CC      kernel/module/kallsyms.o
+  CC      kernel/irq/msi.o
+  CC      kernel/time/timer.o
+  CC      arch/arm64/kernel/hibernate.o
+  CC      kernel/module/procfs.o
+  CC      kernel/module/sysfs.o
+  CC      kernel/irq/ipi.o
+  AS      arch/arm64/kernel/hibernate-asm.o
+  CC      kernel/time/hrtimer.o
+  CC      arch/arm64/kernel/elfcore.o
+  CC      kernel/module/version.o
+  AS      arch/arm64/kernel/vdso-wrap.o
+  CC      kernel/irq/affinity.o
+  AS      arch/arm64/kernel/head.o
+  LDS     arch/arm64/kernel/vmlinux.lds
+  AR      arch/arm64/kernel/built-in.a
+  AR      arch/arm64/built-in.a
+  CC      kernel/futex/core.o
+  AR      kernel/module/built-in.a
+  CC      kernel/futex/syscalls.o
+  AR      kernel/irq/built-in.a
+  CC      kernel/cgroup/cgroup.o
+  CC      kernel/time/sleep_timeout.o
+  CC      kernel/bpf/core.o
+  CC      kernel/futex/pi.o
+  CC      kernel/time/timekeeping.o
+  CC      kernel/futex/requeue.o
+  CC      kernel/futex/waitwake.o
+  AR      kernel/futex/built-in.a
+  CC      kernel/events/core.o
+  CC      kernel/time/ntp.o
+  CC      kernel/bpf/syscall.o
+  CC      kernel/time/clocksource.o
+  CC      kernel/cgroup/rstat.o
+  CC      kernel/cgroup/namespace.o
+  CC      kernel/time/jiffies.o
+  CC      kernel/time/timer_list.o
+  CC      kernel/cgroup/cgroup-v1.o
+  CC      kernel/time/timeconv.o
+  CC      kernel/time/timecounter.o
+  CC      kernel/time/alarmtimer.o
+  CC      kernel/bpf/verifier.o
+  CC      kernel/cgroup/freezer.o
+  CC      kernel/cgroup/legacy_freezer.o
+  CC      kernel/time/posix-timers.o
+  CC      kernel/events/ring_buffer.o
+  CC      kernel/cgroup/pids.o
+  CC      kernel/time/posix-cpu-timers.o
+  CC      kernel/cgroup/cpuset.o
+  CC      kernel/events/callchain.o
+  CC      kernel/time/posix-clock.o
+  CC      kernel/events/hw_breakpoint.o
+  AR      kernel/cgroup/built-in.a
+  CC      kernel/bpf/inode.o
+  CC      kernel/time/itimer.o
+  CC      kernel/time/clockevents.o
+  AR      kernel/events/built-in.a
+  CC      kernel/bpf/helpers.o
+  CC      kernel/time/tick-common.o
+  CC      kernel/fork.o
+  CC      kernel/time/tick-broadcast.o
+  CC      kernel/bpf/tnum.o
+  CC      kernel/exec_domain.o
+  CC      kernel/bpf/log.o
+  CC      kernel/time/tick-broadcast-hrtimer.o
+  CC      kernel/bpf/token.o
+  CC      kernel/time/sched_clock.o
+  CC      kernel/bpf/liveness.o
+  CC      kernel/panic.o
+  CC      kernel/time/tick-oneshot.o
+  CC      kernel/bpf/const_fold.o
+  CC      kernel/time/tick-sched.o
+  CC      kernel/cpu.o
+  CC      kernel/bpf/bpf_iter.o
+  CC      kernel/time/timer_migration.o
+  CC      kernel/time/vsyscall.o
+  CC      kernel/bpf/map_iter.o
+  CC      kernel/exit.o
+  CC      kernel/time/timekeeping_debug.o
+  CC      kernel/bpf/task_iter.o
+  CC      kernel/time/namespace.o
+  CC      kernel/softirq.o
+  CC      kernel/time/namespace_vdso.o
+  CC      kernel/bpf/prog_iter.o
+  CC      kernel/bpf/link_iter.o
+  AR      kernel/time/built-in.a
+  CC      kernel/resource.o
+  CC      kernel/bpf/hashtab.o
+  CC      kernel/sysctl.o
+  CC      kernel/bpf/arraymap.o
+  CC      kernel/capability.o
+  CC      kernel/bpf/percpu_freelist.o
+  CC      kernel/ptrace.o
+  CC      kernel/user.o
+  CC      kernel/bpf/bpf_lru_list.o
+  CC      kernel/bpf/lpm_trie.o
+  CC      kernel/signal.o
+  CC      kernel/bpf/map_in_map.o
+  CC      kernel/sys.o
+  CC      kernel/bpf/bloom_filter.o
+  CC      kernel/umh.o
+  CC      kernel/bpf/local_storage.o
+  CC      kernel/workqueue.o
+  CC      kernel/bpf/queue_stack_maps.o
+  CC      kernel/pid.o
+  CC      kernel/bpf/ringbuf.o
+  CC      kernel/task_work.o
+  CC      kernel/bpf/bpf_insn_array.o
+  CC      kernel/extable.o
+  CC      kernel/bpf/bpf_local_storage.o
+  CC      kernel/params.o
+  CC      kernel/bpf/bpf_task_storage.o
+  CC      kernel/kthread.o
+  CC      kernel/sys_ni.o
+  CC      kernel/bpf/fixups.o
+  CC      kernel/bpf/cfg.o
+  CC      kernel/bpf/states.o
+  CC      kernel/nsproxy.o
+  CC      kernel/bpf/backtrack.o
+  CC      kernel/bpf/check_btf.o
+  CC      kernel/bpf/disasm.o
+  CC      kernel/nstree.o
+  CC      kernel/bpf/mprog.o
+  CC      kernel/nscommon.o
+  CC      kernel/bpf/trampoline.o
+  CC      kernel/notifier.o
+  CC      kernel/bpf/btf.o
+  CC      kernel/bpf/memalloc.o
+  CC      kernel/bpf/rqspinlock.o
+  CC      kernel/ksysfs.o
+  CC      kernel/bpf/stream.o
+  CC      kernel/cred.o
+  CC      kernel/bpf/arena.o
+  CC      kernel/bpf/range_tree.o
+  CC      kernel/reboot.o
+  CC      kernel/bpf/dispatcher.o
+  CC      kernel/async.o
+  CC      kernel/bpf/devmap.o
+  CC      kernel/bpf/cpumap.o
+  CC      kernel/bpf/offload.o
+  CC      kernel/range.o
+  CC      kernel/bpf/net_namespace.o
+  CC      kernel/smpboot.o
+  CC      kernel/bpf/tcx.o
+  CC      kernel/ucount.o
+  CC      kernel/bpf/stackmap.o
+  CC      kernel/bpf/cgroup_iter.o
+  CC      kernel/regset.o
+  CC      kernel/bpf/bpf_cgrp_storage.o
+  CC      kernel/ksyms_common.o
+  CC      kernel/bpf/cgroup.o
+  CC      kernel/groups.o
+  CC      kernel/kcmp.o
+  CC      kernel/bpf/reuseport_array.o
+  CC      kernel/bpf/bpf_struct_ops.o
+  CC      kernel/freezer.o
+  CC      kernel/bpf/cpumask.o
+  CC      kernel/profile.o
+  CC      kernel/bpf/crypto.o
+  CC      kernel/smp.o
+  CC      kernel/uid16.o
+  CC      kernel/bpf/relo_core.o
+  CC      kernel/kallsyms.o
+  CC      kernel/bpf/btf_iter.o
+  CC      kernel/acct.o
+  CC      kernel/bpf/btf_relocate.o
+  CC      kernel/compat.o
+  CC      kernel/bpf/kmem_cache_iter.o
+  CC      kernel/bpf/dmabuf_iter.o
+  CC      kernel/utsname.o
+  CC      kernel/user_namespace.o
+  CC      kernel/pid_namespace.o
+  UPD     kernel/config_data
+  CC      kernel/stop_machine.o
+  AR      kernel/bpf/built-in.a
+  CC      kernel/seccomp.o
+  CC      kernel/relay.o
+  CC      kernel/utsname_sysctl.o
+  CC      kernel/delayacct.o
+  CC      kernel/taskstats.o
+  CC      kernel/tsacct.o
+  CC      kernel/irq_work.o
+  CC      kernel/cpu_pm.o
+  CC      kernel/padata.o
+  CC      kernel/jump_label.o
+  CC      kernel/context_tracking.o
+  CC      kernel/iomem.o
+  CC      kernel/rseq.o
+  GZIP    kernel/config_data.gz
+  CC      kernel/configs.o
+  AR      kernel/built-in.a
+make[1]: *** [/home/runner/work/nexus-os2/nexus-os2/work/linux/Makefile:2144: .] Error 2
+make: *** [Makefile:248: __sub-make] Error 2
+make: Leaving directory '/home/runner/work/nexus-os2/nexus-os2/work/linux'
+note: kernel-patches/30-rk3326/003-input-add-input-polldev-driver.patch applied with fuzz
+note: kernel-patches/30-rk3326/004-input-drivers.patch applied with fuzz
+note: kernel-patches/30-rk3326/008-esp-8089-wifi.patch applied with fuzz
+note: kernel-patches/30-rk3326/023-px30s-tsadc-support.patch applied with fuzz
+note: kernel-patches/30-rk3326/025-px30s-dsi-dphy-timing-table.patch applied with fuzz
+note: kernel-patches/30-rk3326/032-px30s-otp-read-protocol.patch applied with fuzz
+note: kernel-patches/30-rk3326/034-px30s-cru-suspend-resume-restore.patch applied with fuzz
